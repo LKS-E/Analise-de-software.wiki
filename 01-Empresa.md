@@ -3,13 +3,13 @@ Conhecendo seus semelhantes, mudando seus semblantes.
 
 Matheus, Fabiane, Sara, Lucas
 
-# Missão
+## Missão
 Nossa missão é criar uma plataforma segura e inclusiva para estudantes universitários se conectarem, compartilharem experiências e construírem relacionamentos autênticos que enriqueçam suas vidas acadêmicas e pessoais.
 
-# Visão
+## Visão
 Nossa visão é ser a plataforma líder em relacionamentos universitários, conhecida por promover a união, diversidade e crescimento pessoal dos estudantes, criando um ambiente universitário mais colaborativo, empático e inspirador.
 
-# Valores
+## Valores
 **1.Respeito**: Respeitamos e valorizamos as opiniões e experiências de todos os membros da nossa comunidade.
 
 **2.Responsabilidade**: Assumimos a responsabilidade por nossas ações, priorizando a integridade e o impacto positivo.
