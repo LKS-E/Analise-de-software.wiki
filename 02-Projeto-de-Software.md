@@ -1,4 +1,5 @@
 # Resumo
+Uma rede social exclusiva da Universidade Positivo, projetada para conectar alunos de diversos perfis e interesses.
 
 # Descrição detalhada
 ## Funcionamento
