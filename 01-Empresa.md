@@ -1,7 +1,7 @@
 # PocLove  
 Conhecendo seus semelhantes, mudando seus semblantes.
 
-Matheus, Fabiane, Sara, Lucas
+Arthur, Fabiane, Lucas, Matheus, Natalie, Sara. 
 
 ## Missão
 Nossa missão é criar uma plataforma segura e inclusiva para estudantes universitários se conectarem, compartilharem experiências e construírem relacionamentos autênticos que enriqueçam suas vidas acadêmicas e pessoais.
