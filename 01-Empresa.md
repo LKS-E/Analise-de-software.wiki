@@ -1,7 +1,7 @@
 # PocLove  
 Conhecendo seus semelhantes, mudando seus semblantes.
 
-Arthur Dilger Hardt da Rocha Pianaro RGM:38618141, Fabiane dos Reis Ançai RGM:37965468, Lucas Evangelista de Almeida RGM:38668122, Matheus Müller dos Santos RGM:38693500, Natalie Semokoviski, Sara Gonçalves da Silva RGM:38621746.
+Arthur Dilger Hardt da Rocha Pianaro RGM:38618141, Fabiane dos Reis Ançai RGM:37965468, Lucas Evangelista de Almeida RGM:38668122, Matheus Müller dos Santos RGM:38693500, Natalli Ribeiro da Silva Semokoviski RGM:8838718901, Sara Gonçalves da Silva RGM:38621746.
 
 ## Missão
 Nossa missão é criar uma plataforma segura e inclusiva para estudantes universitários se conectarem, compartilharem experiências e construírem relacionamentos autênticos que enriqueçam suas vidas acadêmicas e pessoais.
