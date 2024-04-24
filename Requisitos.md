@@ -139,6 +139,14 @@
 
 > RQNF - M8 O software deve ter mais de 50 usuários.
 
+> RQNF - N9 O aplicativo deve ser responsivo e capaz de lidar com picos de tráfego durante eventos e períodos de alta atividade sem queda de desempenho significativa.[Desempenho]
+
+> RQNF - N10 Deve ser implementado um alto nível de segurança para proteger os dados dos usuários, incluindo informações de perfil e mensagens, contra acesso não autorizado. [Segurança] 
+
+> RQNF - N11 O aplicativo deve ser escalável para lidar com um aumento no número de usuários e eventos, garantindo que a experiência do usuário não seja comprometida. [Escalabilidade]
+
+> RQNF - N12 O aplicativo pode oferecer recursos baseados em localização para permitir que os usuários descubram eventos próximos a eles e se conectem com pessoas que estão participando desses eventos. [Localização]
+
 ## Matriz de rastreabilidade
 || UR - 01 | UR-02 | UR-03 | UR-04 | UR-05 | UR-06 | UR-07 | UR-08 | UR-09 | UR-10 | UR-11 | UR-12 | UR-13 | UR-14 | UR-15 | UR-16 | UR-17 | UR-18 | UR-19 | UR-20 | UR-21 | UR-22 | UR-23 | UR-24 |
 |-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|
