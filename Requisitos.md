@@ -8,38 +8,38 @@
 
 > UR - M3 Como usuário, quero eventos sugeridos com base nos meus interesses, círculo social e localização, para para socializar com pessoas que eu gostar.
 
-> UR - S6 Como usuário, quero poder me cadastrar no aplicativo usando meu e-mail da faculdade para acessar os eventos exclusivos da instituição.
+> UR - S4 Como usuário, quero poder me cadastrar no aplicativo usando meu e-mail da faculdade para acessar os eventos exclusivos da instituição.
 
-> UR - S7 Como usuário, de eventos, desejo criar e gerenciar eventos dentro do aplicativo, especificando detalhes como data, hora, local e descrição.
+> UR - S5 Como usuário, de eventos, desejo criar e gerenciar eventos dentro do aplicativo, especificando detalhes como data, hora, local e descrição.
 
-> UR - S8 Como usuário, quero receber notificações sobre novos eventos com base nos meus interesses e localização.
+> UR - S6 Como usuário, quero receber notificações sobre novos eventos com base nos meus interesses e localização.
 
-> UR - S9 Como usuário, quero poder interagir com outros usuários interessados nos mesmos eventos, facilitando a comunicação e a formação de grupos.
+> UR - S7 Como usuário, quero poder interagir com outros usuários interessados nos mesmos eventos, facilitando a comunicação e a formação de grupos.
 
-> UR - N10 Como usuário, quero poder criar um perfil ao se inscrever no site, incluindo informações básicas como nome, idade, curso e interesses para facilitar a conexão com outros estudantes.
+> UR - N8 Como usuário, quero poder criar um perfil ao se inscrever no site, incluindo informações básicas como nome, idade, curso e interesses para facilitar a conexão com outros estudantes.
 
-> UR - N11 Como usuario, quero poder pesquisar e visualizar perfis de outros usuários, com a capacidade de filtrar por curso, interesses e outras características relevantes, para encontrar potenciais amigos ou parceiros de estudo.
+> UR - N9 Como usuario, quero poder pesquisar e visualizar perfis de outros usuários, com a capacidade de filtrar por curso, interesses e outras características relevantes, para encontrar potenciais amigos ou parceiros de estudo.
 
-> UR - N12 Como usuario, quero poder participar de fóruns e grupos de discussão sobre temas acadêmicos, sociais ou de lazer, para interagir com outros estudantes e construir relações mais profundas.
+> UR - N10 Como usuario, quero poder participar de fóruns e grupos de discussão sobre temas acadêmicos, sociais ou de lazer, para interagir com outros estudantes e construir relações mais profundas.
 
-> UR - N13 Como usuario, quero poder marcar eventos e encontros com outros usuários, facilitando a organização de atividades sociais, grupos de estudo ou eventos culturais dentro da comunidade acadêmica.
+> UR - N11 Como usuario, quero poder marcar eventos e encontros com outros usuários, facilitando a organização de atividades sociais, grupos de estudo ou eventos culturais dentro da comunidade acadêmica.
 
 ### Should Have
-> UR - 14 Como usuário, quero ter a opção de desenvolver um relacionamento amoroso ou de amizade, para não decepcionar pessoas.
+> UR - 12 Como usuário, quero ter a opção de desenvolver um relacionamento amoroso ou de amizade, para não decepcionar pessoas.
 
-> UR - 15 Como usuário, quero ver as fotos das pessoas que eu for conversar, para nivelar o meu interesse na pessoa.
+> UR - 13 Como usuário, quero ver as fotos das pessoas que eu for conversar, para nivelar o meu interesse na pessoa.
 
-> UR - 16 Como usuário, quero poder interagir com outros usuários interessados nos mesmos eventos, facilitando a comunicação e a formação de grupos.
+> UR - 14 Como usuário, quero poder interagir com outros usuários interessados nos mesmos eventos, facilitando a comunicação e a formação de grupos.
 
-> UR - 17 Como usuário, quero poder compartilhar meu perfil, para que meus amigos me encontrem com mais facilidade.
+> UR - 15 Como usuário, quero poder compartilhar meu perfil, para que meus amigos me encontrem com mais facilidade.
 
-> UR - 18 Como usuário, quero poder me cadastrar no aplicativo usando meu e-mail da faculdade para acessar os eventos exclusivos da instituição.
+> UR - 16 Como usuário, quero poder me cadastrar no aplicativo usando meu e-mail da faculdade para acessar os eventos exclusivos da instituição.
 
 ### Could Have
-> UR - 19 Como usuário, quero receber notificações sobre novos eventos com base nos meus interesses, círculo social e localização.
+> UR - 17 Como usuário, quero receber notificações sobre novos eventos com base nos meus interesses, círculo social e localização.
 
 ### Would Have
-> UR - M20 Como usuário, gostaria de trocar de perfil rapidamente, como no Instagram, para não perder muito tempo trocando de conta.
+> UR - M18 Como usuário, gostaria de trocar de perfil rapidamente, como no Instagram, para não perder muito tempo trocando de conta.
 
 ## Requisitos de Sistema
 ### Requisitos Funcionais
