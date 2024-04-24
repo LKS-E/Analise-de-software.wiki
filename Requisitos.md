@@ -58,18 +58,18 @@
 |Pós-condição |O usuário recebe uma lista de eventos filtrados com base em seus interesses especificados |
 |Efeitos Colaterais |Nenhum significativo.|
 
-|RQF - 02 |  |
+|RQF - M2 | Sugestão de conexões |
 |-|-|
-| Função |  |
-|Descrição |  |
-|Entradas |  |
-|Origem |  |
-|Saídas |  |
-|Destino |  |
-|Ação |  |
-|Pré-condição |  |
-|Pós-condição |  |
-|Efeitos Colaterais |  |
+| Função | Sugerir conexão de pessoas semelhantes |
+|Descrição | O aplicativo terá uma aba específica para sugerir conexões com usuários com interesses semelhantes. Disponibilizando a opção de conversa entre os mesmos. |
+|Entradas | Lista de interesses do usuário |
+|Origem | Aba para criar novas conexões |
+|Saídas | Lista de conexões possíveis |
+|Destino | Aba de criar conexões possíveis |
+|Ação | 1) Enviar lista de interesses do usuário para o backend. 2) Receber lista de usuários com interesses semelhantes. 3) Escolher 1- "Pedir para Conectar" ou 2- "Não quero". 4) Se escolher a 1ª opção, envia a solicitação de conexão. 5) Se o usuário aceitar, cria a opção de conversar por mensagem.  |
+|Pré-condição | Nenhuma |
+|Pós-condição | Nova conexão |
+|Efeitos Colaterais | Consome mais dados móveis, por carregar várias fotos |
 
 |RQF - 03 |  |
 |-|-|
@@ -142,10 +142,19 @@
 > RQNF - 08 O software deve ter mais de 50 usuários.
 
 ## Matriz de rastreabilidade
-|| UR - 1 | UR-2 | UR-3 
-|-|-|-|-|
-|RQF-01 | X | X  | X 
-|RQNF-01 |   | X  | 
-|RQNF-02 |   |   |X  
-|RQNF-03 |   |   |   
-|RQNF-04 |   |   |   
+|| UR - 01 | UR-02 | UR-03 | UR-04 | UR-05 | UR-06 | UR-07 | UR-08 | UR-09 | UR-10 | UR-11 | UR-12 | UR-13 | UR-14 | UR-15 | UR-16 | UR-17 | UR-18 | UR-19 | UR-20 | UR-21 | UR-22 | UR-23 | UR-24 |
+|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|
+| RQF-01  | X | X | X 
+| RQF-02  |   |   |  
+| RQF-03  |   |   |  
+| RQF-04  |   |   |  
+| RQF-05  |   |   |  
+| RQF-06  |   |   |  
+| RQNF-01 |   | X | 
+| RQNF-02 |   |   | X  
+| RQNF-03 |   |   |   
+| RQNF-04 |   |   |   
+| RQNF-05 |   |   |   
+| RQNF-06 |   |   |   
+| RQNF-07 |   |   |   
+| RQNF-08 |   |   |   
