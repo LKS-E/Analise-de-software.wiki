@@ -71,7 +71,7 @@
 |Pós-condição | Nova conexão |
 |Efeitos Colaterais | Consome mais dados móveis, por carregar várias fotos |
 
-|RQF - 03 | N |
+|RQF - N3 | Interação |
 |-|-|
 | Função | Participar |
 |Descrição |Usuário expressa interesse em participar de um evento específico.|
