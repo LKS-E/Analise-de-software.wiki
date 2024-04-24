@@ -134,10 +134,10 @@
 > RQNF - 08 O software deve ter mais de 50 usuários.
 
 ## Matriz de rastreabilidade
-|| UR - 1 | UR-2 | UR-3 | UR-4 |
+|| UR - 1 | UR-2 | UR-3 
 |-|-|-|-|
-|RQF-01 | X | X  | X | X
-|RQNF-01 |   | X  |  |
-|RQNF-02 |   |   |X  |
-|RQNF-03 |   |   |   |X
-|RQNF-04 |   |   |   |
+|RQF-01 | X | X  | X 
+|RQNF-01 |   | X  | 
+|RQNF-02 |   |   |X  
+|RQNF-03 |   |   |   
+|RQNF-04 |   |   |   
