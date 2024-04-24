@@ -43,7 +43,7 @@
 
 ## Requisitos de Sistema
 ### Requisitos Funcionais
-|RQF - S1 | Filtragem |
+|RQF - S1 | Filtragem de eventos |
 |-|-|
 | Função |Filtragem de eventos por interesses |
 |Descrição |Esta função permite aos usuários filtrar eventos com base em seus interesses especificados, garantindo que recebam informações relevantes e personalizadas sobre eventos |
