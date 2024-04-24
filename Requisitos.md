@@ -2,11 +2,11 @@
 ## Requisitos de Usuário
 ### Must Have
 
-> UR - 01 Como usuário, quero criar eventos, para socializar.
+> UR - M1 Como usuário, quero criar eventos, para socializar.
 
-> UR - 02 Como usuário, quero ter sugestões de conexão com pessoas semelhantes comigo, para ter mais chances de desenvolver um relacionamento.
+> UR - M2 Como usuário, quero ter sugestões de conexão com pessoas semelhantes comigo, para ter mais chances de desenvolver um relacionamento.
 
-> UR - 03 Como usuário, quero eventos sugeridos com base nos meus interesses, círculo social e localização, para para socializar com pessoas que eu gostar.
+> UR - M3 Como usuário, quero eventos sugeridos com base nos meus interesses, círculo social e localização, para para socializar com pessoas que eu gostar.
 
 > UR - S6 Como usuário, quero poder me cadastrar no aplicativo usando meu e-mail da faculdade para acessar os eventos exclusivos da instituição.
 
