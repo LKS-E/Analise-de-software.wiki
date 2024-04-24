@@ -37,11 +37,7 @@
 |Origem | Interface do usuário ou sistema que solicita a filtragem de eventos |
 |Saídas |  Lista de eventos filtrados com base nos interesses do usuário|
 |Destino | Interface do usuário que exibe os eventos filtrados |
-|Ação |1. Receber lista de interesses do usuário.
-2. Receber lista de eventos disponíveis.
-3. Comparar interesses do usuário com os interesses associados a cada evento.
-4. Selecionar eventos que correspondem aos interesses do usuário.
-5. Retornar a lista de eventos filtrados |
+|Ação |1. Receber lista de interesses do usuário. 2. Receber lista de eventos disponíveis. 3. Comparar interesses do usuário com os interesses associados a cada evento. 4. Selecionar eventos que correspondem aos interesses do usuário. 5. Retornar a lista de eventos filtrados|
 |Pré-condição |As listas de interesses do usuário e eventos disponíveis devem estar disponíveis e atualizadas |
 |Pós-condição |O usuário recebe uma lista de eventos filtrados com base em seus interesses especificados |
 |Efeitos Colaterais |Nenhum significativo.|
