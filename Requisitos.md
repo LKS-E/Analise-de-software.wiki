@@ -117,13 +117,13 @@
 
 
 ### Requisitos Não-funcionais
-> RQNF - 01 O aplicativo deve seguir as regulamentações de proteção de dados. [Proteção]
+> RQNF - S1 O aplicativo deve seguir as regulamentações de proteção de dados. [Proteção]
 
-> RQNF - 02 O aplicativo deve ser compatível com iOS e Android. [Portabilidade]
+> RQNF - S2 O aplicativo deve ser compatível com iOS e Android. [Portabilidade]
 
-> RQNF - 03 O tempo de resposta do aplicativo deve ser menor do que 10 segundos. [Velocidade; Desempenho]
+> RQNF - S3 O tempo de resposta do aplicativo deve ser menor do que 10 segundos. [Velocidade; Desempenho]
 
-> RQNF - 04 O design do aplicativo deve ser simples o suficiente para que qualquer pessoa aprenda a utilizá-lo em 2 dias. [Acessibilidade]
+> RQNF - S4 O design do aplicativo deve ser simples o suficiente para que qualquer pessoa aprenda a utilizá-lo em 2 dias. [Acessibilidade]
 
 > RQNF - 05 O servidor do aplicativo deve estar disponível integralmente.
 
