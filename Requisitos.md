@@ -136,9 +136,9 @@
 ## Matriz de rastreabilidade
 || UR - 1 | UR-2 | UR-3 |
 |-|-|-|-|
-|RQF-01 |  |   |  
-|RQF-01 |   |  |  
-|RQNF-01 |   |   |  
-|RQNF-02 |   |   |  
+|RQF-01 | X | X  | X 
+|RQF-01 | X  |  |  
+|RQNF-01 |   | X  |  
+|RQNF-02 |   |   |X  
 |RQNF-03 |   |   |  
 |RQNF-04 |   |   | 
