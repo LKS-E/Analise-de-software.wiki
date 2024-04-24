@@ -18,6 +18,14 @@
 
 > UR - S8 Como usuário, quero poder interagir com outros usuários interessados nos mesmos eventos, facilitando a comunicação e a formação de grupos.
 
+> UR - N1 Como usuário, quero poder criar um perfil ao se inscrever no site, incluindo informações básicas como nome, idade, curso e interesses para facilitar a conexão com outros estudantes.
+
+> UR - N2 Como usuario, quero poder pesquisar e visualizar perfis de outros usuários, com a capacidade de filtrar por curso, interesses e outras características relevantes, para encontrar potenciais amigos ou parceiros de estudo.
+
+> UR - N3 Como usuario, quero poder participar de fóruns e grupos de discussão sobre temas acadêmicos, sociais ou de lazer, para interagir com outros estudantes e construir relações mais profundas.
+
+> UR - N4 Como usuario, quero poder marcar eventos e encontros com outros usuários, facilitando a organização de atividades sociais, grupos de estudo ou eventos culturais dentro da comunidade acadêmica.
+
 ### Should Have
 > UR - 09 Como usuário, quero ter a opção de desenvolver um relacionamento amoroso ou de amizade, para não decepcionar pessoas.
 
