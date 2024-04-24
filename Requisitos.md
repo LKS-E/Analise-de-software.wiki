@@ -4,44 +4,42 @@
 
 > UR - 01 Como usuário, quero criar eventos, para socializar.
 
-> UR - 02 Como usuário, quero colocar minhas informações no meu perfil, para que outros usuários me conheçam.
+> UR - 02 Como usuário, quero ter sugestões de conexão com pessoas semelhantes comigo, para ter mais chances de desenvolver um relacionamento.
 
-> UR - 03 Como usuário, quero ter sugestões de conexão com pessoas semelhantes comigo, para ter mais chances de desenvolver um relacionamento.
+> UR - 03 Como usuário, quero eventos sugeridos com base nos meus interesses, círculo social e localização, para para socializar com pessoas que eu gostar.
 
-> UR - 04 Como usuário, quero eventos sugeridos com base nos meus interesses, círculo social e localização, para para socializar com pessoas que eu gostar.
+> UR - S6 Como usuário, quero poder me cadastrar no aplicativo usando meu e-mail da faculdade para acessar os eventos exclusivos da instituição.
 
-> UR - S5 Como usuário, quero poder me cadastrar no aplicativo usando meu e-mail da faculdade para acessar os eventos exclusivos da instituição.
+> UR - S7 Como usuário, de eventos, desejo criar e gerenciar eventos dentro do aplicativo, especificando detalhes como data, hora, local e descrição.
 
-> UR - S6 Como usuário, de eventos, desejo criar e gerenciar eventos dentro do aplicativo, especificando detalhes como data, hora, local e descrição.
+> UR - S8 Como usuário, quero receber notificações sobre novos eventos com base nos meus interesses e localização.
 
-> UR - S7 Como usuário, quero receber notificações sobre novos eventos com base nos meus interesses e localização.
+> UR - S9 Como usuário, quero poder interagir com outros usuários interessados nos mesmos eventos, facilitando a comunicação e a formação de grupos.
 
-> UR - S8 Como usuário, quero poder interagir com outros usuários interessados nos mesmos eventos, facilitando a comunicação e a formação de grupos.
+> UR - N10 Como usuário, quero poder criar um perfil ao se inscrever no site, incluindo informações básicas como nome, idade, curso e interesses para facilitar a conexão com outros estudantes.
 
-> UR - N1 Como usuário, quero poder criar um perfil ao se inscrever no site, incluindo informações básicas como nome, idade, curso e interesses para facilitar a conexão com outros estudantes.
+> UR - N11 Como usuario, quero poder pesquisar e visualizar perfis de outros usuários, com a capacidade de filtrar por curso, interesses e outras características relevantes, para encontrar potenciais amigos ou parceiros de estudo.
 
-> UR - N2 Como usuario, quero poder pesquisar e visualizar perfis de outros usuários, com a capacidade de filtrar por curso, interesses e outras características relevantes, para encontrar potenciais amigos ou parceiros de estudo.
+> UR - N12 Como usuario, quero poder participar de fóruns e grupos de discussão sobre temas acadêmicos, sociais ou de lazer, para interagir com outros estudantes e construir relações mais profundas.
 
-> UR - N3 Como usuario, quero poder participar de fóruns e grupos de discussão sobre temas acadêmicos, sociais ou de lazer, para interagir com outros estudantes e construir relações mais profundas.
-
-> UR - N4 Como usuario, quero poder marcar eventos e encontros com outros usuários, facilitando a organização de atividades sociais, grupos de estudo ou eventos culturais dentro da comunidade acadêmica.
+> UR - N13 Como usuario, quero poder marcar eventos e encontros com outros usuários, facilitando a organização de atividades sociais, grupos de estudo ou eventos culturais dentro da comunidade acadêmica.
 
 ### Should Have
-> UR - 09 Como usuário, quero ter a opção de desenvolver um relacionamento amoroso ou de amizade, para não decepcionar pessoas.
+> UR - 14 Como usuário, quero ter a opção de desenvolver um relacionamento amoroso ou de amizade, para não decepcionar pessoas.
 
-> UR - 10 Como usuário, quero ver as fotos das pessoas que eu for conversar, para nivelar o meu interesse na pessoa.
+> UR - 15 Como usuário, quero ver as fotos das pessoas que eu for conversar, para nivelar o meu interesse na pessoa.
 
-> UR - 11 Como usuário, quero poder interagir com outros usuários interessados nos mesmos eventos, facilitando a comunicação e a formação de grupos.
+> UR - 16 Como usuário, quero poder interagir com outros usuários interessados nos mesmos eventos, facilitando a comunicação e a formação de grupos.
 
-> UR - 12 Como usuário, quero poder compartilhar meu perfil, para que meus amigos me encontrem com mais facilidade.
+> UR - 17 Como usuário, quero poder compartilhar meu perfil, para que meus amigos me encontrem com mais facilidade.
 
-> UR - 13 Como usuário, quero poder me cadastrar no aplicativo usando meu e-mail da faculdade para acessar os eventos exclusivos da instituição.
+> UR - 18 Como usuário, quero poder me cadastrar no aplicativo usando meu e-mail da faculdade para acessar os eventos exclusivos da instituição.
 
 ### Could Have
-> UR - 14 Como usuário, quero receber notificações sobre novos eventos com base nos meus interesses, círculo social e localização.
+> UR - 19 Como usuário, quero receber notificações sobre novos eventos com base nos meus interesses, círculo social e localização.
 
 ### Would Have
-> UR - 15 Como usuário, gostaria de trocar de perfil rapidamente, como no Instagram, para não perder muito tempo trocando de conta.
+> UR - M20 Como usuário, gostaria de trocar de perfil rapidamente, como no Instagram, para não perder muito tempo trocando de conta.
 
 ## Requisitos de Sistema
 ### Requisitos Funcionais
@@ -133,13 +131,13 @@
 
 > RQNF - S4 O design do aplicativo deve ser simples o suficiente para que qualquer pessoa aprenda a utilizá-lo em 2 dias. [Acessibilidade]
 
-> RQNF - 05 O servidor do aplicativo deve estar disponível integralmente.
+> RQNF - M5 O servidor do aplicativo deve estar disponível integralmente.
 
-> RQNF - 06 O Back-end deve funcionar nos Sistemas Operacionais: Linux, Mac e Windows.
+> RQNF - M6 O Back-end deve funcionar nos Sistemas Operacionais: Linux, Mac e Windows.
 
-> RQNF - 07 O desenvolvimento do projeto não deve custar mais de 100 reais por mês.
+> RQNF - M7 O desenvolvimento do projeto não deve custar mais de 100 reais por mês.
 
-> RQNF - 08 O software deve ter mais de 50 usuários.
+> RQNF - M8 O software deve ter mais de 50 usuários.
 
 ## Matriz de rastreabilidade
 || UR - 01 | UR-02 | UR-03 | UR-04 | UR-05 | UR-06 | UR-07 | UR-08 | UR-09 | UR-10 | UR-11 | UR-12 | UR-13 | UR-14 | UR-15 | UR-16 | UR-17 | UR-18 | UR-19 | UR-20 | UR-21 | UR-22 | UR-23 | UR-24 |
