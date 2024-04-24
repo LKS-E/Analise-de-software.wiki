@@ -71,18 +71,18 @@
 |Pós-condição | Nova conexão |
 |Efeitos Colaterais | Consome mais dados móveis, por carregar várias fotos |
 
-|RQF - 03 |  |
+|RQF - 03 | N |
 |-|-|
-| Função |  |
-|Descrição |  |
-|Entradas |  |
-|Origem |  |
-|Saídas |  |
-|Destino |  |
-|Ação |  |
-|Pré-condição |  |
-|Pós-condição |  |
-|Efeitos Colaterais |  |
+| Função | Participar |
+|Descrição |Usuário expressa interesse em participar de um evento específico.|
+|Entradas |ID do evento|
+|Origem |Página do evento |
+|Saídas |Confirmação de inscrição|
+|Destino |Banco de Dados|
+|Ação |Registra a intenção do usuário de participar.|
+|Pré-condição |O evento está aberto para inscrições.|
+|Pós-condição |O usuário é registrado como um participante do evento.|
+|Efeitos Colaterais |Não aplicável|
 
 |RQF - 04|  |
 |-|-|
