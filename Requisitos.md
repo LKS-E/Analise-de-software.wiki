@@ -90,8 +90,7 @@
 |Origem | após evento constatado que foi finalizado - aba para conclusão e avaliação|
 |Saídas |Nenhuma|
 |Destino |finalizado eventos - Feedback vai para armazenamento do app - analisando possíveis melhorias|
-|Ação |se avaliações e Feedback bons - compartilharemos e pessoas verão que festas undixadas realmente batem com oq procuram 
-“ se negativa-  analisar e ver se a melhoria está a nosso alcance ou a dos organizadores de eventos|
+|Ação |se avaliações e Feedback bons - compartilharemos e pessoas verão que festas undixadas realmente batem com oq procuram “ se negativa-  analisar e ver se a melhoria está a nosso alcance ou a dos organizadores de eventos|
 |Pré-condição |haver participado do evento sugerido no app - para após realizar a avaliação|
 |Pós-condição | receber o agradecimento pela avaliação - encontrar mais eventos com as mesmas características|
 |Efeitos Colaterais |Nenhuma|
