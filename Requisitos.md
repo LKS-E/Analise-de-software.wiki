@@ -150,8 +150,8 @@
 ## Matriz de rastreabilidade
 || UR - 01 | UR-02 | UR-03 | UR-04 | UR-05 | UR-06 | UR-07 | UR-08 | UR-09 | UR-10 | UR-11 | UR-12 | UR-13 | UR-14 | UR-15 | UR-16 | UR-17 | UR-18 | UR-19 | UR-20 | UR-21 | UR-22 | UR-23 | UR-24 |
 |-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|
-| RQF-01  | X | X | X 
-| RQF-02  |   |   |  
+| RQF-01  | X |   | X 
+| RQF-02  |   | x |  
 | RQF-03  |   |   |  
 | RQF-04  |   |   |  
 | RQF-05  |   |   |  
