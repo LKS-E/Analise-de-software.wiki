@@ -19,21 +19,21 @@
 > UR - S8 Como usuário, quero poder interagir com outros usuários interessados nos mesmos eventos, facilitando a comunicação e a formação de grupos.
 
 ### Should Have
-> UR - 05 Como usuário, quero ter a opção de desenvolver um relacionamento amoroso ou de amizade, para não decepcionar pessoas.
+> UR - 09 Como usuário, quero ter a opção de desenvolver um relacionamento amoroso ou de amizade, para não decepcionar pessoas.
 
-> UR - 06 Como usuário, quero ver as fotos das pessoas que eu for conversar, para nivelar o meu interesse na pessoa.
+> UR - 10 Como usuário, quero ver as fotos das pessoas que eu for conversar, para nivelar o meu interesse na pessoa.
 
-> UR - 07 Como usuário, quero poder interagir com outros usuários interessados nos mesmos eventos, facilitando a comunicação e a formação de grupos.
+> UR - 11 Como usuário, quero poder interagir com outros usuários interessados nos mesmos eventos, facilitando a comunicação e a formação de grupos.
 
-> UR - 08 Como usuário, quero poder compartilhar meu perfil, para que meus amigos me encontrem com mais facilidade.
+> UR - 12 Como usuário, quero poder compartilhar meu perfil, para que meus amigos me encontrem com mais facilidade.
 
-> UR - 09 Como usuário, quero poder me cadastrar no aplicativo usando meu e-mail da faculdade para acessar os eventos exclusivos da instituição.
+> UR - 13 Como usuário, quero poder me cadastrar no aplicativo usando meu e-mail da faculdade para acessar os eventos exclusivos da instituição.
 
 ### Could Have
-> UR - 10 Como usuário, quero receber notificações sobre novos eventos com base nos meus interesses, círculo social e localização.
+> UR - 14 Como usuário, quero receber notificações sobre novos eventos com base nos meus interesses, círculo social e localização.
 
 ### Would Have
-> UR - 11 Como usuário, gostaria de trocar de perfil rapidamente, como no Instagram, para não perder muito tempo trocando de conta.
+> UR - 15 Como usuário, gostaria de trocar de perfil rapidamente, como no Instagram, para não perder muito tempo trocando de conta.
 
 ## Requisitos de Sistema
 ### Requisitos Funcionais
