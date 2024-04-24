@@ -10,6 +10,14 @@
 
 > UR - 04 Como usuário, quero eventos sugeridos com base nos meus interesses, círculo social e localização, para para socializar com pessoas que eu gostar.
 
+> UR - S1 Como usuário, quero poder me cadastrar no aplicativo usando meu e-mail da faculdade para acessar os eventos exclusivos da instituição.
+
+> UR - S2 Como usuário, de eventos, desejo criar e gerenciar eventos dentro do aplicativo, especificando detalhes como data, hora, local e descrição.
+
+> UR - S3 Como usuário, quero receber notificações sobre novos eventos com base nos meus interesses e localização.
+
+> UR - S4 Como usuário, quero poder interagir com outros usuários interessados nos mesmos eventos, facilitando a comunicação e a formação de grupos.
+
 ### Should Have
 > UR - 05 Como usuário, quero ter a opção de desenvolver um relacionamento amoroso ou de amizade, para não decepcionar pessoas.
 
