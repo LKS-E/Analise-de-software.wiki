@@ -37,11 +37,19 @@
 
 > UR - 17 Como usuário, quero poder me cadastrar no aplicativo usando meu e-mail da faculdade para acessar os eventos exclusivos da instituição.
 
+> UR - F20 Como usuário, quero um sistema de avaliação de eventos que me permita compartilhar feedback construtivo e contribuir para a melhoria contínua da qualidade dos eventos disponíveis na plataforma.
+
 ### Could Have
 > UR - 18 Como usuário, quero receber notificações sobre novos eventos com base nos meus interesses, círculo social e localização.
 
+> UR – F21 Como usuário, quero ter a opção de compartilhar mídias como fotos e vídeos nas conversas privadas, para enriquecer as interações e permitir uma comunicação mais visual e pessoal.
+
+> UR – F22 Como usuário, quero poder enviar "emojis" ou adesivos durante as conversas para expressar sentimentos e emoções, tornando as interações mais dinâmicas e envolventes.
+
 ### Would Have
 > UR - M19 Como usuário, gostaria de trocar de perfil rapidamente, como no Instagram, para não perder muito tempo trocando de conta.
+
+> UR - F23 Como usuário, quero uma lista de quebras de gelo para iniciar conversas de forma eficaz, facilitando o engajamento inicial e a construção de relacionamentos.
 
 ## Requisitos de Sistema
 ### Requisitos Funcionais
