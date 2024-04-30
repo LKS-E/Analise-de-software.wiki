@@ -8,23 +8,23 @@
 
 > UR - M3 Como usuário, quero eventos sugeridos com base nos meus interesses, círculo social e localização, para para socializar com pessoas que eu gostar.
 
-> UR - S4 Como usuário, quero poder me cadastrar no aplicativo usando meu e-mail da faculdade para acessar os eventos exclusivos da instituição.
+> UR - S6 Como usuário, quero receber notificações sobre novos eventos com base nos meus interesses e localização. interagir com outros usuários interessados nos mesmos eventos, facilitando a comunicação e a formação de grupos.
 
-> UR - S5 Como usuário, de eventos, desejo criar e gerenciar eventos dentro do aplicativo, especificando detalhes como data, hora, local e descrição.
+> UR - N8 Como usuário, quero criar um perfil ao me inscrever no site, incluindo informações básicas como nome, idade, curso e interesses para facilitar a conexão com outros estudantes.
 
-> UR - S6 Como usuário, quero receber notificações sobre novos eventos com base nos meus interesses e localização.
+> UR - N9 Como usuario, quero pesquisar e visualizar perfis de outros usuários, com a capacidade de filtrar por curso, interesses e outras características relevantes, para encontrar potenciais amigos ou parceiros de estudo.
 
-> UR - S7 Como usuário, quero poder interagir com outros usuários interessados nos mesmos eventos, facilitando a comunicação e a formação de grupos.
-
-> UR - N8 Como usuário, quero poder criar um perfil ao se inscrever no site, incluindo informações básicas como nome, idade, curso e interesses para facilitar a conexão com outros estudantes.
-
-> UR - N9 Como usuario, quero poder pesquisar e visualizar perfis de outros usuários, com a capacidade de filtrar por curso, interesses e outras características relevantes, para encontrar potenciais amigos ou parceiros de estudo.
-
-> UR - N10 Como usuario, quero poder participar de fóruns e grupos de discussão sobre temas acadêmicos, sociais ou de lazer, para interagir com outros estudantes e construir relações mais profundas.
+> UR - N10 Como usuario, quero participar de fóruns e grupos de discussão sobre temas acadêmicos, sociais ou de lazer, para interagir com outros estudantes e construir relações mais profundas.
 
 > UR - N11 Como usuario, quero poder marcar eventos e encontros com outros usuários, facilitando a organização de atividades sociais, grupos de estudo ou eventos culturais dentro da comunidade acadêmica. 
 
-> UR - A12 Como usuario, quero uma área que durante eventos veja pessoas postando foto e já possa dar like, para marcar algo com ela instantaneamente.
+> UR - A12 Como usuario, quero visualizar fotos e vídeos durante eventos, para acompanhar o que meus amigos estão fazendo.
+
+> UR - Como usuário, quero postar fotos e vídeos com tempo limite de visualização de 1 dia, para mostrar aos meus amigos o que estou fazendo.
+
+> UR - Como usuário, quero postar fotos e vídeos durante ou depois dos eventos que eu participar, para marcar memórias com meus amigos.
+
+> UR - Como usuário, quero curtir as fotos e vídeos que foram postados durante e/ou depois do evento, para mostrar que me importo com meus conhecidos.
 
 ### Should Have
 > UR - 13 Como usuário, quero ter a opção de desenvolver um relacionamento amoroso ou de amizade, para não decepcionar pessoas.
@@ -35,7 +35,7 @@
 
 > UR - 16 Como usuário, quero poder compartilhar meu perfil, para que meus amigos me encontrem com mais facilidade.
 
-> UR - 17 Como usuário, quero poder me cadastrar no aplicativo usando meu e-mail da faculdade para acessar os eventos exclusivos da instituição.
+> UR - 17 Como usuário, quero poder incluir meu e-mail da faculdade na minha conta, para acessar os eventos exclusivos da instituição.
 
 > UR - F20 Como usuário, quero um sistema de avaliação de eventos que me permita compartilhar feedback construtivo e contribuir para a melhoria contínua da qualidade dos eventos disponíveis na plataforma.
 
@@ -90,46 +90,46 @@
 |Ação |Registra a intenção do usuário de participar.|
 |Pré-condição |O evento está aberto para inscrições.|
 |Pós-condição |O usuário é registrado como um participante do evento.|
-|Efeitos Colaterais |Não aplicável|
+|Efeitos Colaterais | Nenhum significativo.|
 
-|RQF - A4|Avaliação de eventos |
+|RQF - A4| Avaliação de eventos |
 |-|-|
-| Função |Avaliação de eventos pelos os usuários |
-|Descrição |esta função permite o usuário avaliar o evento no qual ele participou, podendo dar o Feedback positivo ou podendo ate mesmo fazer reclamação de algo que poderia melhorar nos próximos eventos|
-|Entradas |Pós evento - dar Feedback e avaliação|
-|Origem | após evento constatado que foi finalizado - aba para conclusão e avaliação|
+| Função | Avaliação de eventos pelos os usuários |
+|Descrição | Esta função permite o usuário avaliar o evento no qual ele participou, podendo dar o Feedback positivo ou podendo ate mesmo fazer reclamação de algo que poderia melhorar nos próximos eventos|
+|Entradas | Pós evento - dar Feedback e avaliação|
+|Origem | Após evento constatado que foi finalizado - aba para conclusão e avaliação|
 |Saídas |Nenhuma|
-|Destino |finalizado eventos - Feedback vai para armazenamento do app - analisando possíveis melhorias|
-|Ação |se avaliações e Feedback bons - compartilharemos e pessoas verão que festas undixadas realmente batem com oq procuram “ se negativa-  analisar e ver se a melhoria está a nosso alcance ou a dos organizadores de eventos|
-|Pré-condição |haver participado do evento sugerido no app - para após realizar a avaliação|
-|Pós-condição | receber o agradecimento pela avaliação - encontrar mais eventos com as mesmas características|
-|Efeitos Colaterais |Nenhuma|
+|Destino | Finalizado eventos - Feedback vai para armazenamento do app - analisando possíveis melhorias|
+|Ação | Se avaliações e Feedback bons - compartilharemos e pessoas verão que festas undixadas realmente batem com oq procuram “ se negativa-  analisar e ver se a melhoria está a nosso alcance ou a dos organizadores de eventos|
+|Pré-condição | Haver participado do evento sugerido no app - para após realizar a avaliação|
+|Pós-condição | Receber o agradecimento pela avaliação - encontrar mais eventos com as mesmas características|
+|Efeitos Colaterais | Nenhum significativo. |
 
 |RQF - 05|  |
 |-|-|
 | Função |  |
-|Descrição |  |
-|Entradas |  |
-|Origem |  |
-|Saídas |  |
-|Destino |  |
-|Ação |  |
-|Pré-condição |  |
-|Pós-condição |  |
-|Efeitos Colaterais |  |
+|Descrição | Esta função permite que dois usuários sejam considerados um "match" quando ambos expressam interesse mútuo um pelo outro. |
+|Entradas | Dados dos perfis dos usuários, incluindo interesses, preferências e informações de contato. |
+|Origem | Algoritmo de correspondência do aplicativo que analisa os perfis dos usuários em busca de interesses mútuos. |
+|Saídas | Indicação de "match" entre dois usuários. |
+|Destino | Interface do usuário que exibe a correspondência de "match". |
+|Ação | Analisar os perfis dos usuários em busca de interesses mútuos e indicar um "match" quando o interesse é recíproco. |
+|Pré-condição | Os perfis dos usuários devem estar completos e atualizados com informações relevantes. |
+|Pós-condição | Os usuários recebem notificação e/ou indicativo de "match" na interface do aplicativo. |
+|Efeitos Colaterais | Nenhum significativo. |
 
 |RQF - 06|  |
 |-|-|
 | Função |  |
-|Descrição |  |
-|Entradas |  |
-|Origem |  |
-|Saídas |  |
-|Destino |  |
-|Ação |  |
-|Pré-condição |  |
-|Pós-condição |  |
-|Efeitos Colaterais |  |
+|Descrição | A plataforma envia notificações aos usuários sempre que um novo "match" é feito, informando sobre a correspondência mútua de interesse entre os dois usuários. |
+|Entradas | Dados dos perfis dos usuários com "matches". |
+|Origem | Sistema de correspondência e notificação do aplicativo. |
+|Saídas | Notificações de novos "matches". |
+|Destino | Dispositivo do usuário (ex: smartphone, tablet) para exibir as notificações. |
+|Ação | Enviar notificações automáticas sempre que um novo "match" for registrado entre dois usuários. |
+|Pré-condição | As configurações de notificações devem estar ativadas para o usuário. |
+|Pós-condição | Os usuários são notificados imediatamente sobre novos "matches" na plataforma. |
+|Efeitos Colaterais | Nenhum significativo. |
 
 
 ### Requisitos Não-funcionais
@@ -137,25 +137,23 @@
 
 > RQNF - S2 O aplicativo deve ser compatível com iOS e Android. [Portabilidade]
 
-> RQNF - S3 O tempo de resposta do aplicativo deve ser menor do que 10 segundos. [Velocidade; Desempenho]
+> RQNF - 0 O tempo de resposta do aplicativo deve ser menor do que 10 segundos. [Velocidade; Desempenho]
 
-> RQNF - S4 O design do aplicativo deve ser simples o suficiente para que qualquer pessoa aprenda a utilizá-lo em 2 dias. [Acessibilidade]
+> RQNF - 0 O design do aplicativo deve ser simples o suficiente para que qualquer pessoa aprenda a utilizá-lo em 2 dias. [Acessibilidade]
 
-> RQNF - M5 O servidor do aplicativo deve estar disponível integralmente.
+> RQNF - 0 O servidor do aplicativo deve estar disponível integralmente.
 
-> RQNF - M6 O Back-end deve funcionar nos Sistemas Operacionais: Linux, Mac e Windows.
+> RQNF - 0 O Back-end deve funcionar nos Sistemas Operacionais: Linux, Mac e Windows.
 
-> RQNF - M7 O desenvolvimento do projeto não deve custar mais de 100 reais por mês.
+> RQNF - 0 O desenvolvimento do projeto não deve custar mais de 100 reais por mês.
 
-> RQNF - M8 O software deve ter mais de 50 usuários.
+> RQNF - 0 O software deve ter mais de 50 usuários.
 
-> RQNF - N9 O aplicativo deve ser responsivo e capaz de lidar com picos de tráfego durante eventos e períodos de alta atividade sem queda de desempenho significativa.[Desempenho]
+> RQNF - 0 O aplicativo deve ser escalável para lidar com um aumento no número de usuários e eventos, garantindo que a experiência do usuário não seja comprometida. [Escalabilidade]
 
-> RQNF - N10 Deve ser implementado um alto nível de segurança para proteger os dados dos usuários, incluindo informações de perfil e mensagens, contra acesso não autorizado. [Segurança] 
+> RQNF – 0 O aplicativo deve ser capaz de lidar com 100 usuários simultâneos mantendo a estabilidade e o desempenho.
 
-> RQNF - N11 O aplicativo deve ser escalável para lidar com um aumento no número de usuários e eventos, garantindo que a experiência do usuário não seja comprometida. [Escalabilidade]
-
-> RQNF - N12 O aplicativo pode oferecer recursos baseados em localização para permitir que os usuários descubram eventos próximos a eles e se conectem com pessoas que estão participando desses eventos. [Localização]
+> RNF - 0 O app deve ocupar no máximo 1GB do armazenamento do aparelho. [Espaço]
 
 ## Matriz de rastreabilidade
 || UR - 01 | UR-02 | UR-03 | UR-04 | UR-05 | UR-06 | UR-07 | UR-08 | UR-09 | UR-10 | UR-11 | UR-12 | UR-13 | UR-14 | UR-15 | UR-16 | UR-17 | UR-18 | UR-19 | UR-20 | UR-21 | UR-22 | UR-23 | UR-24 |
