@@ -105,9 +105,9 @@
 |Pós-condição | Receber o agradecimento pela avaliação - encontrar mais eventos com as mesmas características|
 |Efeitos Colaterais | Nenhum significativo. |
 
-|RQF - 05|  |
+|RQF - 05| Match entre os usuarios |
 |-|-|
-| Função |  |
+| Função | Interação entre os usuários |
 |Descrição | Esta função permite que dois usuários sejam considerados um "match" quando ambos expressam interesse mútuo um pelo outro. |
 |Entradas | Dados dos perfis dos usuários, incluindo interesses, preferências e informações de contato. |
 |Origem | Algoritmo de correspondência do aplicativo que analisa os perfis dos usuários em busca de interesses mútuos. |
@@ -118,9 +118,9 @@
 |Pós-condição | Os usuários recebem notificação e/ou indicativo de "match" na interface do aplicativo. |
 |Efeitos Colaterais | Nenhum significativo. |
 
-|RQF - 06|  |
+|RQF - 06| Notificação de match |
 |-|-|
-| Função |  |
+| Função | Notificar os usuários |
 |Descrição | A plataforma envia notificações aos usuários sempre que um novo "match" é feito, informando sobre a correspondência mútua de interesse entre os dois usuários. |
 |Entradas | Dados dos perfis dos usuários com "matches". |
 |Origem | Sistema de correspondência e notificação do aplicativo. |
