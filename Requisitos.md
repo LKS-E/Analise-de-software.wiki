@@ -162,13 +162,13 @@
 | RQF-02  |   | x |  
 | RQF-03  |   |   |  
 | RQF-04  |   |   |  
-| RQF-05  |   |   |  
+| RQF-05  |   |  X |  
 | RQF-06  |   |   |  
 | RQNF-01 |   | X | 
 | RQNF-02 |   |   | X  
-| RQNF-03 |   |   |   
-| RQNF-04 |   |   |   
+| RQNF-03 | X  |   |   
+| RQNF-04 |   |  X |   
 | RQNF-05 |   |   |   
-| RQNF-06 |   |   |   
+| RQNF-06 | X  | X  |   
 | RQNF-07 |   |   |   
 | RQNF-08 |   |   |   
