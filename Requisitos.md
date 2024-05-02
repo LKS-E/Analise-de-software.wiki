@@ -137,9 +137,9 @@
 
 > RQNF - S2 O aplicativo deve ser compatível com iOS e Android. [Portabilidade]
 
-> RQNF - 0 O tempo de resposta do aplicativo deve ser menor do que 10 segundos. [Velocidade; Desempenho]
+> RQNF - S0 O tempo de resposta do aplicativo deve ser menor do que 10 segundos. [Velocidade; Desempenho]
 
-> RQNF - 0 O design do aplicativo deve ser simples o suficiente para que qualquer pessoa aprenda a utilizá-lo em 2 dias. [Acessibilidade]
+> RQNF - S0 O design do aplicativo deve ser simples o suficiente para que qualquer pessoa aprenda a utilizá-lo em 2 dias. [Acessibilidade]
 
 > RQNF - 0 O servidor do aplicativo deve estar disponível integralmente.
 
