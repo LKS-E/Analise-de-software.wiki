@@ -10,9 +10,9 @@
 
 > UR - S6 Como usuário, quero receber notificações sobre novos eventos com base nos meus interesses e localização. interagir com outros usuários interessados nos mesmos eventos, facilitando a comunicação e a formação de grupos.
 
-> UR - N8 Como usuário, quero criar um perfil ao me inscrever no site, incluindo informações básicas como nome, idade, curso e interesses para facilitar a conexão com outros estudantes.
+> UR - S8 Como usuário, quero criar um perfil ao me inscrever no site, incluindo informações básicas como nome, idade, curso e interesses para facilitar a conexão com outros estudantes.
 
-> UR - N9 Como usuario, quero pesquisar e visualizar perfis de outros usuários, com a capacidade de filtrar por curso, interesses e outras características relevantes, para encontrar potenciais amigos ou parceiros de estudo.
+> UR - S9 Como usuario, quero pesquisar e visualizar perfis de outros usuários, com a capacidade de filtrar por curso, interesses e outras características relevantes, para encontrar potenciais amigos ou parceiros de estudo.
 
 > UR - N10 Como usuario, quero participar de fóruns e grupos de discussão sobre temas acadêmicos, sociais ou de lazer, para interagir com outros estudantes e construir relações mais profundas.
 
