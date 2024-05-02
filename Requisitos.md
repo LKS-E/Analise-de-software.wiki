@@ -137,9 +137,9 @@
 
 > RQNF - S2 O aplicativo deve ser compatível com iOS e Android. [Portabilidade]
 
-> RQNF - S0 O tempo de resposta do aplicativo deve ser menor do que 10 segundos. [Velocidade; Desempenho]
+> RQNF - 0 O tempo de resposta do aplicativo deve ser menor do que 10 segundos. [Velocidade; Desempenho]
 
-> RQNF - S0 O design do aplicativo deve ser simples o suficiente para que qualquer pessoa aprenda a utilizá-lo em 2 dias. [Acessibilidade]
+> RQNF - 0 O design do aplicativo deve ser simples o suficiente para que qualquer pessoa aprenda a utilizá-lo em 2 dias. [Acessibilidade]
 
 > RQNF - 0 O servidor do aplicativo deve estar disponível integralmente.
 
@@ -153,8 +153,29 @@
 
 > RQNF – 0 O aplicativo deve ser capaz de lidar com 100 usuários simultâneos mantendo a estabilidade e o desempenho.
 
-> RNF - 0 O app deve ocupar no máximo 1GB do armazenamento do aparelho. [Espaço]
+> RQNF - 0 Deve ser capaz de recuperar-se automaticamente de falhas e erros, minimizando o impacto na experiência do usuário.
 
+> RQNF - 0 Deve ser acessível para pessoas com diferentes níveis de habilidade técnica e necessidades de acessibilidade
+
+> RQNF - 0 O aplicativo deve ser confiável e livre de falhas, com testes rigorosos de qualidade para garantir uma experiência estável para o usuário.
+
+> RQNF - 0 O aplicativo deve suportar múltiplos idiomas e ser capaz de se adaptar dinamicamente à localização do usuário.
+
+> RQNF - 0 Deve fornecer conteúdo relevante e personalizado com base na região e preferências de idioma do usuário.
+
+> RQNF - 0 Deve oferecer suporte a tecnologias assistivas e fornecer uma experiência inclusiva para todos os usuários.
+
+> RQNF - 0 O aplicativo deve ser capaz de se integrar com outras plataformas e serviços externos, como calendários, sistemas de mensagens e redes sociais, para facilitar a comunicação e interação entre os usuários.
+
+> RQNF - 0 Deve seguir os padrões e protocolos de integração estabelecidos para garantir uma interoperabilidade suave com outras ferramentas e serviços
+
+> RQNF - 0 A interface do usuário deve ser intuitiva e fácil de usar, com navegação clara e instruções compreensíveis.
+
+> RQNF - 0  O APP DEVE OFERECER AO USUARIO A OPÇÃO DE DENUNCIAR OUTROS USUARIOS POR NÃO ESTAR COMPRINDO COM DIRETRIZES INFORMADAS
+
+> RQNF - 0  O APP DEVE TER VEREFICAÇÃO DE USUARIO POR BIOMETRIA CADASTRADA NO APARELHO
+
+> RNF - 0 O app deve ocupar no máximo 1GB do armazenamento do aparelho. [Espaço]
 ## Matriz de rastreabilidade
 || UR - 01 | UR-02 | UR-03 | UR-04 | UR-05 | UR-06 | UR-07 | UR-08 | UR-09 | UR-10 | UR-11 | UR-12 | UR-13 | UR-14 | UR-15 | UR-16 | UR-17 | UR-18 | UR-19 | UR-20 | UR-21 | UR-22 | UR-23 | UR-24 |
 |-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|
