@@ -192,14 +192,26 @@
 | RQF-04  |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | X |
 | RQF-05  |   |   |   |   |   | X | 
 | RQF-06  |   |   |   | 
-| RQNF-01 |   | X |   | X
-| RQNF-02 |   |   | X | 
-| RQNF-03 | X |   |   | 
-| RQNF-04 |   | X |   | X
-| RQNF-06 | X | X |   
+| RQNF-01 |   |   |   |  
+| RQNF-02 |   |   |   | 
+| RQNF-03 |   |   |   | 
+| RQNF-04 |   |   |   |  
+| RQNF-06 |   |   |   
 | RQNF-07 |   |   |   
 | RQNF-08 |   |   | 
-| RQNF-08 |   |   | 
-| RQNF-08 |   |   | 
-| RQNF-08 |   |   | 
-| RQNF-08 |   |   |   
+| RQNF-09 |   |   | 
+| RQNF-10 |   |   | 
+| RQNF-11 |   |   | 
+| RQNF-12 |   |   |   
+| RQNF-13 |   |   | 
+| RQNF-14 |   |   | 
+| RQNF-15 |   |   | 
+| RQNF-16 |   |   | 
+| RQNF-17 |   |   | 
+| RQNF-18 |   |   | 
+| RQNF-19 |   |   | 
+| RQNF-20 |   |   | 
+| RQNF-21 |   |   | 
+| RQNF-22 |   |   | 
+| RQNF-23 |   |   | 
+| RQNF-24 |   | X |   |   |   | X |   | X |   |   |   |   | X | X |   | X |   |   |   | X |
