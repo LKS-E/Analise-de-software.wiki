@@ -30,18 +30,18 @@ Passo | Ação
 3.2 | O aplicativo emite um erro, mostrando o que o usuário deve corrigir.
 3.3 | O usuário volta pro fluxo principal (P5).
 
-### UC02 - Nome do caso de uso
+### UC02 - Sugestão Personalizada de Eventos
 Campo | Descrição
 -- | --
-Requisitos Relacionados | Alguma indicação de quais requisitos este caso de uso cumpre parcial ou completamente.
-Descrição Detalhada | O que o detalhe significa e por que é útil
-Pré-Condições | O que precisa acontecer antes que o caso de uso possa ser executado.
-Pós-Condição de Sucesso | Qual deve ser a condição do sistema se o caso de uso for executado com sucesso.
-Pós-Condição de Falha | Qual deve ser a condição do sistema se o caso de uso falhar em ser executado com sucesso.
-Atores Principais | Os principais atores que participam do caso de uso. Geralmente inclui os atores que desencadeiam ou recebem diretamente informações da execução de um caso de uso.
-Atores Secundários | Atores que participam, mas não são os principais jogadores na execução de um caso de uso.
-Gatilho | Evento disparado por um ator que faz o caso de uso ser executado
-Casos Incluídos | Outros casos de uso mencionados neste caso
+Requisitos Relacionados | UR - 3
+Descrição Detalhada | Este caso de uso descreve o processo pelo qual um sistema sugere eventos aos usuários com base em seus interesses, círculo social e localização, visando promover a socialização entre pessoas com afinidades semelhantes.
+Pré-Condições | O usuário deve estar registrado e autenticado no sistema.
+Pós-Condição de Sucesso | O sistema apresenta uma lista de eventos recomendados ao usuário, que são relevantes aos seus interesses, círculo social e localização.
+Pós-Condição de Falha | O usuário é notificado sobre a impossibilidade de gerar sugestões e é convidado a atualizar seu perfil ou tentar novamente mais tarde.
+Atores Principais | Usuário A pessoa que busca sugestões de eventos para socializar.
+Atores Secundários | Organizadores de Eventos: Entidades que criam e gerenciam eventos que podem ser recomendados.
+Gatilho | O sistema automaticamente inicia o processo de geração de recomendações de eventos.
+Casos Incluídos | Nenhum
 
 * #### Fluxo Principal:
 Passo | Ação
