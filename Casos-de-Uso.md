@@ -46,22 +46,21 @@ Casos Incluídos | Nenhum
 * #### Fluxo Principal:
 Passo | Ação
 -- | --
-1 | Passo 1
-2 | Passo 2
-3 | Passo 3
-4 | Passo 4
-5 | Passo 5
-6 | Passo 6
+1 | O usuário navega até "Eventos Sugeridos".
+2 | O sistema coleta dados do perfil do usuário (interesses, localização)
+3 | O sistema analisa os dados e gera uma lista de eventos recomendados.
+4 | O usuário vê a lista de eventos, aplica filtros e confirma presença.
+5 | O sistema configura notificações para eventos confirmados e novos eventos relevantes.
+6 | O usuário conclui a interação, e o sistema salva as ações realizadas.
 
 * #### Fluxo Alternativo:
 Passo | Ação
 -- | --
-X.1 | Passo X.1
-X.2 | Passo X.2
-X.3 | Passo X.3
-Y.1 | Passo Y.1
-Y.2 | Passo Y.2
-Y.3 | Passo Y.3
+5.1 | O sistema informa que o perfil precisa ser atualizado.
+5.2 | O usuário atualiza as informações necessárias no perfil.
+5.3 | O sistema reprocessa os dados do perfil atualizado.
+5.4 | O sistema exibe novas sugestões de eventos, e o usuário interage com elas (aplica filtros, confirma presença, convida amigos).
+
 
 ### UC03 - Nome do caso de uso
 Campo | Descrição
