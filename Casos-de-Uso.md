@@ -65,15 +65,15 @@ Passo | Ação
 ### UC03 - Integrar Evento
 Campo | Descrição
 -- | --
-Requisitos Relacionados | Alguma indicação de quais requisitos este caso de uso cumpre parcial ou completamente.
-Descrição Detalhada | O que o detalhe significa e por que é útil
-Pré-Condições | O que precisa acontecer antes que o caso de uso possa ser executado.
-Pós-Condição de Sucesso | Qual deve ser a condição do sistema se o caso de uso for executado com sucesso.
-Pós-Condição de Falha | Qual deve ser a condição do sistema se o caso de uso falhar em ser executado com sucesso.
-Atores Principais | Os principais atores que participam do caso de uso. Geralmente inclui os atores que desencadeiam ou recebem diretamente informações da execução de um caso de uso.
-Atores Secundários | Atores que participam, mas não são os principais jogadores na execução de um caso de uso.
-Gatilho | Evento disparado por um ator que faz o caso de uso ser executado
-Casos Incluídos | Outros casos de uso mencionados neste caso
+Requisitos Relacionados | Este caso de uso cumpre completamente o requisito funcional, que estabelece que o sistema deve permitir aos responsáveis adicionar novos eventos ao calendário.
+Descrição Detalhada |Este caso de uso descreve o processo de integração de um novo evento ao sistema. Ele envolve a coleta de informações do evento, como título, data, localização e descrição, e sua inserção no banco de dados do sistema para que o evento seja exibido corretamente para os usuários. A integração do evento também pode envolver a atualização de calendários, notificação de participantes e sincronização com outros sistemas. A integração garante que os eventos sejam consistentes e acessíveis em toda a plataforma. 
+Pré-Condições | O usuário tem permissão para adicionar eventos ao sistema. - As informações do evento a serem integradas estão disponíveis e são precisas.
+Pós-Condição de Sucesso | Após a execução bem-sucedida deste caso de uso, o evento é integrado com sucesso ao sistema. As informações do evento são armazenadas no banco de dados e estão disponíveis para visualização e interação pelos usuários. O sistema pode atualizar calendários, notificar participantes e sincronizar informações com outros sistemas conforme necessário.
+Pós-Condição de Falha | Se o caso de uso falhar em ser executado com sucesso, o evento não será integrado ao sistema. Nenhuma informação do evento será armazenada e o sistema permanecerá inalterado. O usuário pode ser notificado sobre a falha na integração para que possam tentar novamente ou revisar as informações do evento.
+Atores Principais | Administrador do Sistema, Usuário Autorizado (universitários).
+Atores Secundários | Sistema de Notificação, Sistema de Calendário.
+Gatilho | O gatilho para a execução deste caso de uso é quando um administrador do sistema ou usuário autorizado decide adicionar um novo evento ao sistema. Isso pode ser feito clicando em um botão de "Adicionar Evento" ou acessando uma funcionalidade específica no painel de administração.
+Casos Incluídos | O gatilho para a execução deste caso de uso é quando um administrador do sistema ou usuário autorizado decide adicionar um novo evento ao sistema. Isso pode ser feito clicando em um botão de "Adicionar Evento" ou acessando uma funcionalidade específica no painel de administração.
 
 * #### Fluxo Principal:
 Passo | Ação
