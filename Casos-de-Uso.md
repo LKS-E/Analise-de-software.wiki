@@ -89,12 +89,12 @@ Passo | Ação
 * #### Fluxo Alternativo:
 Passo | Ação
 -- | --
-X.1 | O usuário tenta adicionar um evento ao sistema.
-X.2 | O sistema detecta que as informações do evento estão incompletas.
-X.3 | Em vez de rejeitar a integração, o sistema oferece ao usuário a opção de preencher as informações em falta.
-Y.1 | O usuário fornece as informações necessárias para o evento.
-Y.2 | O usuário corrige as informações e o processo de integração continua.
-Y.3 | O evento é integrado com sucesso ao sistema.
+2.1 | O usuário tenta adicionar um evento ao sistema.
+2.2 | O sistema detecta que as informações do evento estão incompletas.
+2.3 | Em vez de rejeitar a integração, o sistema oferece ao usuário a opção de preencher as informações em falta.
+2.1 | O usuário fornece as informações necessárias para o evento.
+2.2 | O usuário corrige as informações e o processo de integração continua.
+5.3 | O evento é integrado com sucesso ao sistema.
 
 ### UC04 - Nome do caso de uso
 Campo | Descrição
