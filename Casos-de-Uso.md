@@ -62,7 +62,7 @@ Passo | Ação
 5.4 | O sistema exibe novas sugestões de eventos, e o usuário interage com elas (aplica filtros, confirma presença, convida amigos).
 
 
-### UC03 - Nome do caso de uso
+### UC03 - Integrar Evento
 Campo | Descrição
 -- | --
 Requisitos Relacionados | Alguma indicação de quais requisitos este caso de uso cumpre parcial ou completamente.
@@ -78,12 +78,13 @@ Casos Incluídos | Outros casos de uso mencionados neste caso
 * #### Fluxo Principal:
 Passo | Ação
 -- | --
-1 | Passo 1
-2 | Passo 2
-3 | Passo 3
-4 | Passo 4
-5 | Passo 5
-6 | Passo 6
+1 | O sistema externo inicia o processo de integração enviando uma solicitação ao sistema.
+2 | O sistema recebe a solicitação de integração de evento.
+3 | O sistema verifica a validade dos dados do evento fornecidos pelo sistema externo.
+4 | O sistema integra os detalhes do evento ao seu banco de dados interno.
+5 | O sistema envia uma confirmação de integração bem-sucedida ao sistema externo.
+6 | O sistema atualiza o status do evento para refletir a integração bem-sucedida.
+7 | O sistema externo recebe a confirmação e conclui o processo de integração do evento.
 
 * #### Fluxo Alternativo:
 Passo | Ação
