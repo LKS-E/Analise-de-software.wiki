@@ -62,7 +62,7 @@ Passo | Ação
 5.4 | O sistema exibe novas sugestões de eventos, e o usuário interage com elas (aplica filtros, confirma presença, convida amigos).
 
 
-### UC03 - Integrar Evento
+### UC03 - Ingressar Evento
 Campo | Descrição
 -- | --
 Requisitos Relacionados | Este caso de uso cumpre completamente o requisito funcional, que estabelece que o sistema deve permitir aos responsáveis adicionar novos eventos ao calendário.
