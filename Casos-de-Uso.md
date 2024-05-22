@@ -67,8 +67,7 @@ Campo | Descrição
 -- | --
 Requisitos Relacionados | Este caso de uso cumpre completamente o requisito funcional, que estabelece que o sistema deve permitir aos usuários ingressar em eventos existentes no calendário.
 Descrição Detalhada | Este caso de uso descreve o processo de ingressar em um evento existente no sistema. Envolve a seleção do evento desejado pelo usuário e a confirmação do interesse em participar. O sistema registra a participação do usuário no evento, permitindo-lhes acessar informações detalhadas, receber atualizações e interagir com outros participantes, se aplicável.
-Pré-Condições |1 O usuário está autenticado no sistema.
-2 O evento ao qual o usuário deseja ingressar está disponível no calendário.
+Pré-Condições |1- O usuário está autenticado no sistema. 2- O evento ao qual o usuário deseja ingressar está disponível no calendário.
 Pós-Condição de Sucesso | Após a execução bem-sucedida deste caso de uso, o usuário é registrado como participante do evento. Eles têm acesso às informações do evento e estão aptos a interagir com ele conforme necessário.
 Pós-Condição de Falha | Se o caso de uso falhar em ser executado com sucesso, o usuário não será registrado como participante do evento. Eles não terão acesso às informações detalhadas nem poderão interagir com o evento.
 Atores Principais | Usuário Autenticado (universitários).
