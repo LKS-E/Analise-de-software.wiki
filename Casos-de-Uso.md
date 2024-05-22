@@ -1,5 +1,9 @@
 # Descrição de Casos de Uso
 
+### Diagrama
+
+https://lucid.app/lucidchart/4b42331d-967f-4ed9-92c6-b6ff71485e6b/edit?viewport_loc=-2653%2C-1313%2C2561%2C1182%2C0_0&invitationId=inv_638e648c-52dd-45e3-a2b2-32ad2a6a8e55
+
 ### UC01 - Criar evento
 Campo | Descrição
 -- | --
