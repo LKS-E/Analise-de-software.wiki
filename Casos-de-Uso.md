@@ -95,7 +95,7 @@ Passo | Ação
 5.2 | O sistema exibe uma mensagem de confirmação ao usuário, informando que sua participação foi registrada com sucesso.
 5.3 | O usuário é redirecionado para a página de detalhes do evento, onde pode encontrar mais informações e interagir com outros participantes, se aplicável.
 
-### UC04 - Nome do caso de uso
+### UC04 - Adicionar e Gerenciar Amigos/Interesses
 Campo | Descrição
 -- | --
 Requisitos Relacionados | Esse caso cumpre completamente o requisito funcional, que estabelece que o sistema permitirá que o usuário gerencie seus "amigos/interesses" em sua conta
