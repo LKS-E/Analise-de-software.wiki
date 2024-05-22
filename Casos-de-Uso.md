@@ -88,12 +88,13 @@ Passo | Ação
 * #### Fluxo Alternativo:
 Passo | Ação
 -- | --
-2.1 | O usuário tenta adicionar um evento ao sistema.
-2.2 | O sistema detecta que as informações do evento estão incompletas.
-2.3 | Em vez de rejeitar a integração, o sistema oferece ao usuário a opção de preencher as informações em falta.
-2.1 | O usuário fornece as informações necessárias para o evento.
-2.2 | O usuário corrige as informações e o processo de integração continua.
-5.3 | O evento é integrado com sucesso ao sistema.
+x.1 | O usuário autenticado navega até a página de detalhes do evento ou à lista de eventos disponíveis.
+x.2 | Antes de permitir o ingresso, o sistema verifica se ainda há vagas disponíveis para o evento selecionado.
+x.3 | Se todas as vagas para o evento estiverem preenchidas, o sistema informa ao usuário que não é possível ingressar no momento devido ao limite de participantes ter sido atingido. O sistema pode sugerir eventos semelhantes ou oferecer a opção de entrar em uma lista de espera, caso haja.
+x.4 | Se houver vagas disponíveis, o sistema apresenta ao usuário a opção de ingressar no evento. O usuário confirma o interesse em participar clicando em um botão ou link designado para essa ação.
+x.5 | Após o usuário confirmar o interesse em participar, o sistema verifica se o usuário já não está registrado como participante do evento.
+x.6 | Uma mensagem de confirmação é exibida para o usuário, informando que eles foram registrados com sucesso como participantes do evento.
+x.7 |Após confirmar o ingresso, o sistema redireciona o usuário para a página de detalhes do evento, onde eles podem encontrar informações adicionais sobre o evento, como localização, agenda, palestrantes, etc.
 
 ### UC04 - Nome do caso de uso
 Campo | Descrição
