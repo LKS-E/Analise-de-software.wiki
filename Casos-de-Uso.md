@@ -201,3 +201,41 @@ Y.1 | Passo Y.1
 Y.2 | Passo Y.2
 Y.3 | Passo Y.3
 
+### UC07 - ESCOLHA DE EVENTOS
+Campo | Descrição
+-- | --
+Requisitos Relacionados |  este caso de uso  possibilita o usuario acessar e escolher eventos de sua preferencia
+Descrição Detalhada | este caso de uso descreve o processo de escolha de eventos que os usuarios participaram. Ele envolve a coleta de eventos lançados no app, como dados, locais, descriçoes adicionadas e a escolha da preferencia do usuario
+Pré-Condições | o usuario tem o acesso a todos os dados dos eventos que estão abertos no sistema onde tem a possibilidade de escolher 
+Pós-Condição de Sucesso | apos a escolha deste caso de uso, o evento fica na aba de eventos programados, onde notificara qundo estiver proximo da data, e fornecendo a descriçao para ○ usuario ter acesso a qualquer momento e poder cancela-lo a qualquer momento
+Pós-Condição de Falha |se o caso de uso falhar, o usuario tem a opção de tentar escolher novamente o mesmo evento, se o problema percestir nas proximas 2 tentativas aparecera uma mensagem para ele tentar em instante, se apos isso ainda persistir ele tera a possibilidade de entrar em contato com nosso sistema de atendimento ao usuario e relatar o problema
+Atores Principais | usuario, sistema do app
+Atores Secundários | sistema de notificação, sistema de calendario
+Gatilho | O gatilho para este caso de Uso, deve ser na pagina inicial do app a aba
+"eventos" onde ira mostrar todas informaçoes e opção logo abaixo "tenho interesse"
+Casos Incluídos | apos a realização da inscrição no primeiro evento, n aba de "eventos" aparece-ra a nova opção Opção de "para mim" que sera uma aba de eventos com descriçoes parecidas com a que ele ja fo
+
+* #### Fluxo Principal:
+Passo | Ação
+-- | --
+1|o sistema carrega eventos disponiveis
+2|o sistema mostra os eventos
+3|o usuario le as informaçoes
+4|0 usario seleciona os eventos que gostou
+5|o sistema salva as informaçoes
+6|o sistema coloca as informaçoes no perfil do usuario
+7|o usuario pode ver todas essas nformaçoes
+8|o sistema notifica proximo a data
+
+* #### Fluxo Alternativo:
+Passo | Ação
+-- | --
+x1|o usuario tenta escolher o evento
+x2|o sistema nao reconhece todas informaçoes
+x3|o sistema possibilita uma nova tentativa
+y4|o usuario tenta novamente
+y5|o sistema reconhece corretamente
+y6|o sistema marca no perfil do usuario
+y7|o usuario tem acesso as informaçoes
+
+
