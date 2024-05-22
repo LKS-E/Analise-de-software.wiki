@@ -62,28 +62,33 @@ Passo | Ação
 5.4 | O sistema exibe novas sugestões de eventos, e o usuário interage com elas (aplica filtros, confirma presença, convida amigos).
 
 
-### UC03 - Ingressar Evento
+### UC03 - Ingressar a um Evento
 Campo | Descrição
 -- | --
 Requisitos Relacionados | Este caso de uso cumpre completamente o requisito funcional, que estabelece que o sistema deve permitir aos usuários ingressar em eventos existentes no calendário.
-Descrição Detalhada | Este caso de uso descreve o processo de ingressar em um evento existente no sistema. Envolve a seleção do evento desejado pelo usuário e a confirmação do interesse em participar. O sistema registra a participação do usuário no evento, permitindo-lhes acessar informações detalhadas, receber atualizações e interagir com outros participantes, se aplicável.Pré-Condições | O usuário tem permissão para adicionar eventos ao sistema. - As informações do evento a serem integradas estão disponíveis e são precisas.
-Pós-Condição de Sucesso | Após a execução bem-sucedida deste caso de uso, o evento é integrado com sucesso ao sistema. As informações do evento são armazenadas no banco de dados e estão disponíveis para visualização e interação pelos usuários. O sistema pode atualizar calendários, notificar participantes e sincronizar informações com outros sistemas conforme necessário.
-Pós-Condição de Falha | Se o caso de uso falhar em ser executado com sucesso, o evento não será integrado ao sistema. Nenhuma informação do evento será armazenada e o sistema permanecerá inalterado. O usuário pode ser notificado sobre a falha na integração para que possam tentar novamente ou revisar as informações do evento.
-Atores Principais | Administrador do Sistema, Usuário Autorizado (universitários).
-Atores Secundários | Sistema de Notificação, Sistema de Calendário.
-Gatilho | O gatilho para a execução deste caso de uso é quando um administrador do sistema ou usuário autorizado decide adicionar um novo evento ao sistema. Isso pode ser feito clicando em um botão de "Adicionar Evento" ou acessando uma funcionalidade específica no painel de administração.
-Casos Incluídos | O gatilho para a execução deste caso de uso é quando um administrador do sistema ou usuário autorizado decide adicionar um novo evento ao sistema. Isso pode ser feito clicando em um botão de "Adicionar Evento" ou acessando uma funcionalidade específica no painel de administração.
+Descrição Detalhada | Este caso de uso descreve o processo de ingressar em um evento existente no sistema. Envolve a seleção do evento desejado pelo usuário e a confirmação do interesse em participar. O sistema registra a participação do usuário no evento, permitindo-lhes acessar informações detalhadas, receber atualizações e interagir com outros participantes, se aplicável.
+Pré-Condições |1 O usuário está autenticado no sistema.
+2 O evento ao qual o usuário deseja ingressar está disponível no calendário.
+Pós-Condição de Sucesso | Após a execução bem-sucedida deste caso de uso, o usuário é registrado como participante do evento. Eles têm acesso às informações do evento e estão aptos a interagir com ele conforme necessário.
+Pós-Condição de Falha | Se o caso de uso falhar em ser executado com sucesso, o usuário não será registrado como participante do evento. Eles não terão acesso às informações detalhadas nem poderão interagir com o evento.
+Atores Principais | Usuário Autenticado (universitários).
+Atores Secundários | Nenhum.
+Gatilho | O gatilho para a execução deste caso de uso é quando um usuário autenticado decide ingressar em um evento existente. Isso pode ser feito ao selecionar um evento na lista disponível e clicar em um botão ou link de "Ingressar" associado a esse evento.
+Casos Incluídos | Nenhum.
 
 * #### Fluxo Principal:
 Passo | Ação
 -- | --
-1 | O sistema externo inicia o processo de integração enviando uma solicitação ao sistema.
-2 | O sistema recebe a solicitação de integração de evento.
-3 | O sistema verifica a validade dos dados do evento fornecidos pelo sistema externo.
-4 | O sistema integra os detalhes do evento ao seu banco de dados interno.
-5 | O sistema envia uma confirmação de integração bem-sucedida ao sistema externo.
-6 | O sistema atualiza o status do evento para refletir a integração bem-sucedida.
-7 | O sistema externo recebe a confirmação e conclui o processo de integração do evento.
+1 | O usuário acessa a lista de eventos disponíveis no sistema.
+O usuário seleciona o evento ao qual deseja ingressar.
+2 | O sistema exibe informações detalhadas sobre o evento selecionado, incluindo título, data, localização e descrição.
+O sistema fornece opções para o usuário confirmar seu interesse em participar do evento.
+3 | O usuário confirma seu interesse em participar do evento selecionado.
+O sistema registra a participação do usuário no evento.
+4 | O sistema permite que o usuário acesse informações detalhadas sobre o evento, como agenda, palestrantes, atividades, entre outros, conforme disponível.
+5 | O sistema envia uma confirmação de integração bem-sucedida ao sistema externo. O usuário pode interagir com o evento, participando de discussões, enviando perguntas, respondendo a enquetes, entre outras atividades interativas, conforme disponível.
+6 | O usuário concluiu com sucesso o processo de ingresso no evento.
+O sistema agora permite que o usuário acesse o evento e participe das atividades associadas a ele.  
 
 * #### Fluxo Alternativo:
 Passo | Ação
