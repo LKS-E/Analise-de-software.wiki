@@ -131,38 +131,42 @@ Z.2 | O usuário escolhe um amigo/interesse que deseja remover.
 Z.3 | O aplicativo pede uma confirmação para remover o amigo/interesse.
 Z.4 | Após confirmação, o amigo/interesse é removido da lista.
 
-### UC05 - Nome do caso de uso
+### UC05 - Enviar Mensagens
 Campo | Descrição
 -- | --
-Requisitos Relacionados | Alguma indicação de quais requisitos este caso de uso cumpre parcial ou completamente.
-Descrição Detalhada | O que o detalhe significa e por que é útil
-Pré-Condições | O que precisa acontecer antes que o caso de uso possa ser executado.
-Pós-Condição de Sucesso | Qual deve ser a condição do sistema se o caso de uso for executado com sucesso.
-Pós-Condição de Falha | Qual deve ser a condição do sistema se o caso de uso falhar em ser executado com sucesso.
-Atores Principais | Os principais atores que participam do caso de uso. Geralmente inclui os atores que desencadeiam ou recebem diretamente informações da execução de um caso de uso.
-Atores Secundários | Atores que participam, mas não são os principais jogadores na execução de um caso de uso.
-Gatilho | Evento disparado por um ator que faz o caso de uso ser executado
-Casos Incluídos | Outros casos de uso mencionados neste caso
+Requisitos Relacionados | O caso de uso cumpre completamente o requisito funcional, que estabelece que o sistema permita com que usuários que se tornaram amigos/interesses possam conversar entre si atravé de um chat gerado pelo próprio sistema dentro do aplicativo.
+Descrição Detalhada | Este caso de uso descreve como um usuário pode enviar e receber mensagens diretas de outros usuários no aplicativo. A funcionalidade inclui a capacidade de iniciar novas conversas, receber notificações sobre novas mensagens e visualizar o histórico de conversas.
+Pré-Condições | 1- O usuário deve estar logado no aplicativo. 2- O usuário deve ter um perfil configurado. 3- O usuário deve ter pelo menos um amigo/interesse adicionado para iniciar uma conversa.
+Pós-Condição de Sucesso | 1- A mensagem é enviada com sucesso para o destinatário. 2- O destinatário recebe uma notificação sobre a nova mensagem. 3- A conversa é registrada no histórico de mensagens de ambos os usuários.
+Pós-Condição de Falha | 1- A mensagem não é enviada devido a problemas técnicos. 2- O destinatário não recebe a notificação sobre a nova mensagem. 3- A conversa não é registrada corretamente no histórico de mensagens.
+Atores Principais | 1- Usuário (Remetente). 2- Usuário (Destinatário)
+Atores Secundários | Sistema de Notificação
+Gatilho | O usuário decide enviar uma mensagem direta para outro usuário.
+Casos Incluídos | 1- Enviar Notificação de Nova Mensagem. 2- Visualizar Histórico de Mensagens
 
 * #### Fluxo Principal:
 Passo | Ação
 -- | --
-1 | Passo 1
-2 | Passo 2
-3 | Passo 3
-4 | Passo 4
-5 | Passo 5
-6 | Passo 6
+1 | O usuário navega até sua lista de amigos/interesses.
+2 | O usuário escolhe o amigo/interesse com quem deseja iniciar uma conversa.
+3 | O usuário digita a mensagem no campo de texto.
+4 | O usuário clica no botão "Enviar" para enviar a mensagem.
+5 | O aplicativo processa a mensagem e a envia ao destinatário.
+6 | O destinatário recebe uma notificação sobre a nova mensagem.
+7 | A conversa é registrada no histórico de mensagens de ambos os usuários.
 
 * #### Fluxo Alternativo:
 Passo | Ação
 -- | --
-X.1 | Passo X.1
-X.2 | Passo X.2
-X.3 | Passo X.3
-Y.1 | Passo Y.1
-Y.2 | Passo Y.2
-Y.3 | Passo Y.3
+X.1 | O sistema detecta um problema técnico e a mensagem não é enviada.
+X.2 | O usuário é notificado do erro e recebe a opção de tentar enviar a mensagem novamente.
+X.3 | O usuário pode tentar reenviar a mensagem, reiniciando do passo 3 do fluxo principal.
+Y.1 | A mensagem é enviada com sucesso e o destinatário é notificado.
+Y.2 | O destinatário não responde imediatamente à mensagem.
+Y.3 | A conversa é registrada no histórico, e o remetente pode visualizar a mensagem enviada e aguardar uma resposta
+Z.1 | O usuário digita a mensagem no campo de texto.
+Z.2 | O usuário opta por cancelar o envio da mensagem.
+Z.3 | A mensagem é descartada e não é registrada no histórico.
 
 ### UC06 - Nome do caso de uso
 Campo | Descrição
