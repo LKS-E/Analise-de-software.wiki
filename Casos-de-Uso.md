@@ -98,35 +98,38 @@ Passo | Ação
 ### UC04 - Nome do caso de uso
 Campo | Descrição
 -- | --
-Requisitos Relacionados | Alguma indicação de quais requisitos este caso de uso cumpre parcial ou completamente.
-Descrição Detalhada | O que o detalhe significa e por que é útil
-Pré-Condições | O que precisa acontecer antes que o caso de uso possa ser executado.
-Pós-Condição de Sucesso | Qual deve ser a condição do sistema se o caso de uso for executado com sucesso.
-Pós-Condição de Falha | Qual deve ser a condição do sistema se o caso de uso falhar em ser executado com sucesso.
-Atores Principais | Os principais atores que participam do caso de uso. Geralmente inclui os atores que desencadeiam ou recebem diretamente informações da execução de um caso de uso.
-Atores Secundários | Atores que participam, mas não são os principais jogadores na execução de um caso de uso.
-Gatilho | Evento disparado por um ator que faz o caso de uso ser executado
-Casos Incluídos | Outros casos de uso mencionados neste caso
+Requisitos Relacionados | Esse caso cumpre completamente o requisito funcional, que estabelece que o sistema permitirá que o usuário gerencie seus "amigos/interesses" em sua conta
+Descrição Detalhada | Este caso de uso descreve como um usuário pode adicionar outros usuários à sua lista de amigos ou interesses e gerenciar essas conexões dentro do aplicativo. Isso inclui enviar solicitações de amizade/interesse, aceitar ou rejeitar solicitações recebidas e remover conexões existentes. A funcionalidade permite que o usuário veja as atividades e eventos de seus amigos/interesses e interaja com eles de maneira mais próxima.
+Pré-Condições | 1- O usuário deve estar logado no aplicativo. 2- O usuáro deve ter um perfil configurado
+Pós-Condição de Sucesso | 1- O usuário adicionou um ou mais outros usuários à sua lista de amigos/interesses. 2- O usuário pode visualizar e interagir com as atividades e eventos dos amigos/interesses adicionados.
+Pós-Condição de Falha | 1- A solicitação de amizade/interesse não foi enviada ou aceita. 2- O usuário não consegue adicionar o outro usuário à sua lista de amigos/interesses. 3- O usuário não consegue remover um amigo/interesse existente.
+Ator Principal | Usuário
+Atores Secundários | 1- Outro Usuário (que recebe a solicitação). 2- Sistema de Notificação
+Gatilho | O usuário decide adicionar outro usuário como amigo/interesse.
+Casos Incluídos | 1- Enviar Solicitação de Amizade/Interesse. 2- Aceitar/Rejeitar Solicitação de Amizade/Interesse. 3- Remover Amigo/Interesse.
 
 * #### Fluxo Principal:
 Passo | Ação
 -- | --
-1 | Passo 1
-2 | Passo 2
-3 | Passo 3
-4 | Passo 4
-5 | Passo 5
-6 | Passo 6
+1 | O usuário navega pelo aplicativo e seleciona o perfil de outro usuário que deseja adicionar.
+2 | Na página de perfil, o usuário encontra e clica no botão "Adicionar como Amigo/Interesse".
+3 | O aplicativo envia uma notificação ao usuário que foi adicionado, informando-o da solicitação.
+4 | O usuário que recebeu a solicitação pode aceitar ou recusar a solicitação de amizade/interesse.
+5 | Se a solicitação for aceita, ambos os usuários são notificados da nova conexão.
+6 | O usuário original agora pode ver as atividades e eventos do amigo/interesse em seu feed.
 
 * #### Fluxo Alternativo:
 Passo | Ação
 -- | --
-X.1 | Passo X.1
-X.2 | Passo X.2
-X.3 | Passo X.3
-Y.1 | Passo Y.1
-Y.2 | Passo Y.2
-Y.3 | Passo Y.3
+X.1 | O usuário que recebeu a solicitação opta por rejeitá-la.
+X.2 | O usuário que enviou a solicitação é notificado da rejeição.
+X.3 | Nenhuma conexão é estabelecida entre os usuários.
+Y.1 | A solicitação permanece pendente até que o usuário adicionado tome uma ação (aceitar ou rejeitar).
+Y.2 | O usuário que enviou a solicitação pode verificar o status da mesma (pendente, aceita ou rejeitada) em sua área de notificações.
+Z.1 | O usuário navega até sua lista de amigos/interesses.
+Z.2 | O usuário escolhe um amigo/interesse que deseja remover.
+Z.3 | O aplicativo pede uma confirmação para remover o amigo/interesse.
+Z.4 | Após confirmação, o amigo/interesse é removido da lista.
 
 ### UC05 - Nome do caso de uso
 Campo | Descrição
