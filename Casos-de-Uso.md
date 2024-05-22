@@ -78,16 +78,12 @@ Casos Incluídos | Nenhum.
 * #### Fluxo Principal:
 Passo | Ação
 -- | --
-1 | O usuário acessa a lista de eventos disponíveis no sistema.
-O usuário seleciona o evento ao qual deseja ingressar.
-2 | O sistema exibe informações detalhadas sobre o evento selecionado, incluindo título, data, localização e descrição.
-O sistema fornece opções para o usuário confirmar seu interesse em participar do evento.
-3 | O usuário confirma seu interesse em participar do evento selecionado.
-O sistema registra a participação do usuário no evento.
+1 | O usuário acessa a lista de eventos disponíveis no sistema. O usuário seleciona o evento ao qual deseja ingressar.
+2 | O sistema exibe informações detalhadas sobre o evento selecionado, incluindo título, data, localização e descrição. O sistema fornece opções para o usuário confirmar seu interesse em participar do evento.
+3 | O usuário confirma seu interesse em participar do evento selecionado. O sistema registra a participação do usuário no evento.
 4 | O sistema permite que o usuário acesse informações detalhadas sobre o evento, como agenda, palestrantes, atividades, entre outros, conforme disponível.
 5 | O sistema envia uma confirmação de integração bem-sucedida ao sistema externo. O usuário pode interagir com o evento, participando de discussões, enviando perguntas, respondendo a enquetes, entre outras atividades interativas, conforme disponível.
-6 | O usuário concluiu com sucesso o processo de ingresso no evento.
-O sistema agora permite que o usuário acesse o evento e participe das atividades associadas a ele.  
+6 | O usuário concluiu com sucesso o processo de ingresso no evento. O sistema agora permite que o usuário acesse o evento e participe das atividades associadas a ele.  
 
 * #### Fluxo Alternativo:
 Passo | Ação
