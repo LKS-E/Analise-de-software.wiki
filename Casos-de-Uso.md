@@ -78,7 +78,7 @@ Casos Incluídos | Nenhum.
 * #### Fluxo Principal:
 Passo | Ação
 -- | --
-1 | O usuário acessa a lista de eventos disponíveis no sistema. O usuário seleciona o evento ao qual deseja ingressar.
+1 | O usuário acessa a lista de eventos disponíveis no sistema confere se tem vagas. O usuário seleciona o evento ao qual deseja ingressar.
 2 | O sistema exibe informações detalhadas sobre o evento selecionado, incluindo título, data, localização e descrição. O sistema fornece opções para o usuário confirmar seu interesse em participar do evento.
 3 | O usuário confirma seu interesse em participar do evento selecionado. O sistema registra a participação do usuário no evento.
 4 | O sistema permite que o usuário acesse informações detalhadas sobre o evento, como agenda, palestrantes, atividades, entre outros, conforme disponível.
@@ -88,13 +88,12 @@ Passo | Ação
 * #### Fluxo Alternativo:
 Passo | Ação
 -- | --
-x.1 | O usuário autenticado navega até a página de detalhes do evento ou à lista de eventos disponíveis.
-x.2 | Antes de permitir o ingresso, o sistema verifica se ainda há vagas disponíveis para o evento selecionado.
-x.3 | Se todas as vagas para o evento estiverem preenchidas, o sistema informa ao usuário que não é possível ingressar no momento devido ao limite de participantes ter sido atingido. O sistema pode sugerir eventos semelhantes ou oferecer a opção de entrar em uma lista de espera, caso haja.
-x.4 | Se houver vagas disponíveis, o sistema apresenta ao usuário a opção de ingressar no evento. O usuário confirma o interesse em participar clicando em um botão ou link designado para essa ação.
-x.5 | Após o usuário confirmar o interesse em participar, o sistema verifica se o usuário já não está registrado como participante do evento.
-x.6 | Uma mensagem de confirmação é exibida para o usuário, informando que eles foram registrados com sucesso como participantes do evento.
-x.7 |Após confirmar o ingresso, o sistema redireciona o usuário para a página de detalhes do evento, onde eles podem encontrar informações adicionais sobre o evento, como localização, agenda, palestrantes, etc.
+1.1 | O usuário escolhe o evento desejado na lista disponível.
+1.2 | O sistema verifica se ainda há vagas disponíveis para o evento selecionado.
+3.3 | O usuário confirma seu interesse em participar do evento.
+5.1 | O sistema registra a participação do usuário no evento selecionado.
+5.2 | O sistema exibe uma mensagem de confirmação ao usuário, informando que sua participação foi registrada com sucesso.
+5.3 | O usuário é redirecionado para a página de detalhes do evento, onde pode encontrar mais informações e interagir com outros participantes, se aplicável.
 
 ### UC04 - Nome do caso de uso
 Campo | Descrição
