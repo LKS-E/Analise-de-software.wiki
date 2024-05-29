@@ -167,7 +167,7 @@ Pré-Condições |  O usuário deve estar autenticado e com uma conversa privada
 Pós-Condição de Sucesso | A mídia é compartilhada e visível para o destinatário.
 Pós-Condição de Falha | Mensagem de erro é exibida.
 Atores Principais | Usuário Comum.
-Atores Secundários | Sistema.
+Atores Secundários | Nenhum.
 Gatilho | Seleção da opção de compartilhar mídia.
 Casos Incluídos |  UC05: Enviar Mensagens.
 
