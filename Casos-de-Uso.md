@@ -38,7 +38,7 @@ Passo | Ação
 Campo | Descrição
 -- | --
 Requisitos Relacionados | UR - 3
-Descrição Detalhada | Este caso de uso descreve o processo pelo qual um sistema sugere eventos aos usuários com base em seus interesses, círculo social e localização, visando promover a socialização entre pessoas com afinidades semelhantes.
+Descrição Detalhada | Um sistema que sugere eventos aos usuários considerando seus interesses, amigos e localização para promover interações entre pessoas com interesses semelhantes.
 Pré-Condições | O usuário deve estar registrado e autenticado no sistema.
 Pós-Condição de Sucesso | O sistema apresenta uma lista de eventos recomendados ao usuário, que são relevantes aos seus interesses, círculo social e localização.
 Pós-Condição de Falha | O usuário é notificado sobre a impossibilidade de gerar sugestões e é convidado a atualizar seu perfil ou tentar novamente mais tarde.
@@ -70,7 +70,7 @@ Passo | Ação
 Campo | Descrição
 -- | --
 Requisitos Relacionados | UR-4
-Descrição Detalhada | Este caso de uso descreve o processo de ingressar em um evento existente no sistema. Envolve a seleção do evento desejado pelo usuário e a confirmação do interesse em participar. O sistema registra a participação do usuário no evento, permitindo-lhes acessar informações detalhadas, receber atualizações e interagir com outros participantes, se aplicável.
+Descrição Detalhada | Explica como entrar em um evento no sistema, escolher o evento desejado e confirmar a participação.
 Pré-Condições |1- O usuário está autenticado no sistema. 2- O evento ao qual o usuário deseja ingressar está disponível no calendário.
 Pós-Condição de Sucesso | Após a execução bem-sucedida deste caso de uso, o usuário é registrado como participante do evento. Eles têm acesso às informações do evento e estão aptos a interagir com ele conforme necessário.
 Pós-Condição de Falha | Se o caso de uso falhar em ser executado com sucesso, o usuário não será registrado como participante do evento. Eles não terão acesso às informações detalhadas nem poderão interagir com o evento.
@@ -102,8 +102,8 @@ Passo | Ação
 Campo | Descrição
 -- | --
 Requisitos Relacionados | UR-16
-Descrição Detalhada | Este caso de uso descreve como um usuário pode adicionar outros usuários à sua lista de amigos ou interesses e gerenciar essas conexões dentro do aplicativo. Isso inclui enviar solicitações de amizade/interesse, aceitar ou rejeitar solicitações recebidas e remover conexões existentes. A funcionalidade permite que o usuário veja as atividades e eventos de seus amigos/interesses e interaja com eles de maneira mais próxima.
-Pré-Condições | 1- O usuário deve estar logado no aplicativo. 2- O usuáro deve ter um perfil configurado
+Descrição Detalhada | Explica como um usuário pode adicionar amigos ou interesses no aplicativo, gerenciar essas conexões e interagir com eles, incluindo envio e aceitação de solicitações de amizade/interesse, além de visualizar atividades e eventos de amigos/interesses.
+Pré-Condições | 1- O usuário deve estar logado no aplicativo. 2- O usuário deve ter um perfil configurado
 Pós-Condição de Sucesso | 1- O usuário adicionou um ou mais outros usuários à sua lista de amigos/interesses. 2- O usuário pode visualizar e interagir com as atividades e eventos dos amigos/interesses adicionados.
 Pós-Condição de Falha | 1- A solicitação de amizade/interesse não foi enviada ou aceita. 2- O usuário não consegue adicionar o outro usuário à sua lista de amigos/interesses. 3- O usuário não consegue remover um amigo/interesse existente.
 Ator Principal | Usuário
@@ -130,8 +130,8 @@ Passo | Ação
 ### UC05 - Enviar Mensagens
 Campo | Descrição
 -- | --
-Requisitos Relacionados | UR-21; UR-22; UR-24
-Descrição Detalhada | Este caso de uso descreve como um usuário pode enviar e receber mensagens diretas de outros usuários no aplicativo. A funcionalidade inclui a capacidade de iniciar novas conversas, receber notificações sobre novas mensagens e visualizar o histórico de conversas.
+Requisitos Relacionados | UR-22; UR-24
+Descrição Detalhada | Descreve como um usuário pode trocar mensagens diretas com outros usuários no aplicativo, incluindo iniciar novas conversas, receber notificações de mensagens novas e acessar o histórico de conversas.
 Pré-Condições | 1- O usuário deve estar logado no aplicativo. 2- O usuário deve ter um perfil configurado. 3- O usuário deve ter pelo menos um amigo/interesse adicionado para iniciar uma conversa.
 Pós-Condição de Sucesso | 1- A mensagem é enviada com sucesso para o destinatário. 2- O destinatário recebe uma notificação sobre a nova mensagem. 3- A conversa é registrada no histórico de mensagens de ambos os usuários.
 Pós-Condição de Falha | 1- O sistema informa que houve erro ao enviar a mensagem.
