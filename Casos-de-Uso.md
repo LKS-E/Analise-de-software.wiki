@@ -158,74 +158,38 @@ Passo | Ação
 4.2 | O usuário é notificado do erro e tem a opção de notificar erro.
 4.3 | O usuário pode tentar reenviar a mensagem, reiniciando do passo 3 do fluxo principal.
 
-### UC06 - Nome do caso de uso
+### UC06 - Compartilhar Mídias
 Campo | Descrição
 -- | --
-Requisitos Relacionados | Alguma indicação de quais requisitos este caso de uso cumpre parcial ou completamente.
-Descrição Detalhada | O que o detalhe significa e por que é útil
-Pré-Condições | O que precisa acontecer antes que o caso de uso possa ser executado.
-Pós-Condição de Sucesso | Qual deve ser a condição do sistema se o caso de uso for executado com sucesso.
-Pós-Condição de Falha | Qual deve ser a condição do sistema se o caso de uso falhar em ser executado com sucesso.
-Atores Principais | Os principais atores que participam do caso de uso. Geralmente inclui os atores que desencadeiam ou recebem diretamente informações da execução de um caso de uso.
-Atores Secundários | Atores que participam, mas não são os principais jogadores na execução de um caso de uso.
-Gatilho | Evento disparado por um ator que faz o caso de uso ser executado
-Casos Incluídos | Outros casos de uso mencionados neste caso
+Requisitos Relacionados | UR - 21
+Descrição Detalhada |Permitir que os usuários compartilhem fotos e vídeos em conversas privadas.
+Pré-Condições |  O usuário deve estar autenticado e com uma conversa privada ativa.
+Pós-Condição de Sucesso | A mídia é compartilhada e visível para o destinatário.
+Pós-Condição de Falha | Mensagem de erro é exibida.
+Atores Principais | Usuário Comum.
+Atores Secundários | Sistema.
+Gatilho | Seleção da opção de compartilhar mídia.
+Casos Incluídos |  UC05: Enviar Mensagens.
+
 
 * #### Fluxo Principal:
 Passo | Ação
 -- | --
-1 | Passo 1
-2 | Passo 2
-3 | Passo 3
-4 | Passo 4
-5 | Passo 5
-6 | Passo 6
+1 | O usuário acessa uma conversa privada.
+2 | O usuário seleciona a opção de compartilhar mídia.
+3 | O sistema apresenta opções para selecionar fotos ou vídeos.
+4 | O usuário seleciona a mídia desejada e confirma o envio.
+5 | O sistema verifica a compatibilidade e tamanho da mídia.
+6 | O sistema envia a mídia ao destinatário.
+7 | O sistema notifica ambos os usuários do envio bem-sucedido.
 
 * #### Fluxo Alternativo:
 Passo | Ação
 -- | --
-X.1 | Passo X.1
-X.2 | Passo X.2
-X.3 | Passo X.3
-Y.1 | Passo Y.1
-Y.2 | Passo Y.2
-Y.3 | Passo Y.3
+5.1 | O sistema verifica a compatibilidade e o tamanho da mídia selecionada pelo usuário.
+5.2 | Se a mídia não é compatível ou excede o tamanho permitido o sistema exibe uma mensagem de erro indicando o problema específico ("Formato de mídia não suportado" ou "Tamanho do arquivo excede o limite permitido").
+5.3 | O sistema interrompe o processo de envio.
+5.4 |  O usuário retorna à tela de seleção de mídia para tentar novamente com um arquivo compatível ou de tamanho adequado.
 
-### UC07 - ESCOLHA DE EVENTOS
-Campo | Descrição
--- | --
-Requisitos Relacionados |  este caso de uso  possibilita o usuario acessar e escolher eventos de sua preferencia
-Descrição Detalhada | este caso de uso descreve o processo de escolha de eventos que os usuarios participaram. Ele envolve a coleta de eventos lançados no app, como dados, locais, descriçoes adicionadas e a escolha da preferencia do usuario
-Pré-Condições | o usuario tem o acesso a todos os dados dos eventos que estão abertos no sistema onde tem a possibilidade de escolher 
-Pós-Condição de Sucesso | apos a escolha deste caso de uso, o evento fica na aba de eventos programados, onde notificara qundo estiver proximo da data, e fornecendo a descriçao para ○ usuario ter acesso a qualquer momento e poder cancela-lo a qualquer momento
-Pós-Condição de Falha |se o caso de uso falhar, o usuario tem a opção de tentar escolher novamente o mesmo evento, se o problema percestir nas proximas 2 tentativas aparecera uma mensagem para ele tentar em instante, se apos isso ainda persistir ele tera a possibilidade de entrar em contato com nosso sistema de atendimento ao usuario e relatar o problema
-Atores Principais | usuario, sistema do app
-Atores Secundários | sistema de notificação, sistema de calendario
-Gatilho | O gatilho para este caso de Uso, deve ser na pagina inicial do app a aba
-"eventos" onde ira mostrar todas informaçoes e opção logo abaixo "tenho interesse"
-Casos Incluídos | apos a realização da inscrição no primeiro evento, n aba de "eventos" aparece-ra a nova opção Opção de "para mim" que sera uma aba de eventos com descriçoes parecidas com a que ele ja fo
-
-* #### Fluxo Principal:
-Passo | Ação
--- | --
-1|o sistema carrega eventos disponiveis
-2|o sistema mostra os eventos
-3|o usuario le as informaçoes
-4|0 usario seleciona os eventos que gostou
-5|o sistema salva as informaçoes
-6|o sistema coloca as informaçoes no perfil do usuario
-7|o usuario pode ver todas essas nformaçoes
-8|o sistema notifica proximo a data
-
-* #### Fluxo Alternativo:
-Passo | Ação
--- | --
-x1|o usuario tenta escolher o evento
-x2|o sistema nao reconhece todas informaçoes
-x3|o sistema possibilita uma nova tentativa
-y4|o usuario tenta novamente
-y5|o sistema reconhece corretamente
-y6|o sistema marca no perfil do usuario
-y7|o usuario tem acesso as informaçoes
 
 
