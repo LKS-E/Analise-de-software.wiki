@@ -1,8 +1,8 @@
+# Diagrama
+
+![image](https://github.com/Luc4s-E/Analise-de-software/assets/85532087/2021752c-0aa4-49d0-9962-77dc6ca7c350)
+
 # Descrição de Casos de Uso
-
-### Diagrama
-
-https://lucid.app/lucidchart/4b42331d-967f-4ed9-92c6-b6ff71485e6b/edit?viewport_loc=-2653%2C-1313%2C2561%2C1182%2C0_0&invitationId=inv_638e648c-52dd-45e3-a2b2-32ad2a6a8e55
 
 ### UC01 - Criar evento
 Campo | Descrição
@@ -15,7 +15,7 @@ Pós-Condição de Falha | Se falhar por falta de informações, o sistema deve 
 Atores Principais | Usuário criador do evento.
 Atores Secundários | usuário comum, sistema.
 Gatilho | Clicar no botão "Criar evento", 
-Casos Incluídos | Nenhum
+Casos Incluídos | UC-2
 
 * #### Fluxo Principal:
 Passo | Ação
@@ -25,7 +25,7 @@ Passo | Ação
 3 | O aplicativo abre a página de criar novo evento.
 4 | O usuário preenche as informações necessárias: local, horário e objetivo.
 5 | O usuário clica em "Criar evento".
-6 | O sistema compartilha o evento criado para todos os usuários relevantes.
+6 `estende`: Sugestão Personalizada de Eventos | O sistema pode compartilhar o evento criado para todos os usuários relevantes.
 
 * #### Fluxo Alternativo:
 Passo | Ação
@@ -69,7 +69,7 @@ Passo | Ação
 ### UC03 - Ingressar a um Evento
 Campo | Descrição
 -- | --
-Requisitos Relacionados | Este caso de uso cumpre completamente o requisito funcional, que estabelece que o sistema deve permitir aos usuários ingressar em eventos existentes no calendário.
+Requisitos Relacionados | UR-4
 Descrição Detalhada | Este caso de uso descreve o processo de ingressar em um evento existente no sistema. Envolve a seleção do evento desejado pelo usuário e a confirmação do interesse em participar. O sistema registra a participação do usuário no evento, permitindo-lhes acessar informações detalhadas, receber atualizações e interagir com outros participantes, se aplicável.
 Pré-Condições |1- O usuário está autenticado no sistema. 2- O evento ao qual o usuário deseja ingressar está disponível no calendário.
 Pós-Condição de Sucesso | Após a execução bem-sucedida deste caso de uso, o usuário é registrado como participante do evento. Eles têm acesso às informações do evento e estão aptos a interagir com ele conforme necessário.
@@ -82,40 +82,39 @@ Casos Incluídos | Nenhum.
 * #### Fluxo Principal:
 Passo | Ação
 -- | --
-1 | O usuário acessa a lista de eventos disponíveis no sistema confere se tem vagas. O usuário seleciona o evento ao qual deseja ingressar.
-2 | O sistema exibe informações detalhadas sobre o evento selecionado, incluindo título, data, localização e descrição. O sistema fornece opções para o usuário confirmar seu interesse em participar do evento.
-3 | O usuário confirma seu interesse em participar do evento selecionado. O sistema registra a participação do usuário no evento.
-4 | O sistema permite que o usuário acesse informações detalhadas sobre o evento, como agenda, palestrantes, atividades, entre outros, conforme disponível.
-5 | O sistema envia uma confirmação de integração bem-sucedida ao sistema externo. O usuário pode interagir com o evento, participando de discussões, enviando perguntas, respondendo a enquetes, entre outras atividades interativas, conforme disponível.
-6 | O usuário concluiu com sucesso o processo de ingresso no evento. O sistema agora permite que o usuário acesse o evento e participe das atividades associadas a ele.  
+1 | O usuário acessa a lista de eventos disponíveis. 
+2 | O usuário seleciona o evento ao qual deseja ingressar.
+3 | O sistema exibe informações detalhadas sobre o evento selecionado (título, data, localização e descrição), fornecendo opções para o usuário confirmar sua inscrição do evento.
+4 | O usuário confirma seu interesse em participar do evento selecionado. 
+5 | O sistema verifica se ainda há vagas disponíveis para o evento selecionado.
+6 | O sistema registra a participação do usuário no evento.
+7 | O sistema exibe mais informações ao usuário (agenda, palestrantes, atividades, entre outros, conforme disponível).
+8 | O sistema envia uma confirmação de integração bem-sucedida ao sistema externo. O usuário pode interagir com o evento, participando de discussões, enviando perguntas, respondendo a enquetes, entre outras atividades interativas, conforme disponível.
+9 | O usuário concluiu com sucesso o processo de ingresso no evento. O sistema agora permite que o usuário acesse o evento e participe das atividades associadas a ele.  
 
 * #### Fluxo Alternativo:
 Passo | Ação
 -- | --
-1.1 | O usuário escolhe o evento desejado na lista disponível.
-1.2 | O sistema verifica se ainda há vagas disponíveis para o evento selecionado.
-3.3 | O usuário confirma seu interesse em participar do evento.
-5.1 | O sistema registra a participação do usuário no evento selecionado.
-5.2 | O sistema exibe uma mensagem de confirmação ao usuário, informando que sua participação foi registrada com sucesso.
-5.3 | O usuário é redirecionado para a página de detalhes do evento, onde pode encontrar mais informações e interagir com outros participantes, se aplicável.
+5.1 | O sistema vê que o evento está sem vagas.
+5.2 | O sistema exibe uma mensagem informando que acabaram as vagas.
 
 ### UC04 - Adicionar e Gerenciar Amigos/Interesses
 Campo | Descrição
 -- | --
-Requisitos Relacionados | Esse caso cumpre completamente o requisito funcional, que estabelece que o sistema permitirá que o usuário gerencie seus "amigos/interesses" em sua conta
+Requisitos Relacionados | UR-16
 Descrição Detalhada | Este caso de uso descreve como um usuário pode adicionar outros usuários à sua lista de amigos ou interesses e gerenciar essas conexões dentro do aplicativo. Isso inclui enviar solicitações de amizade/interesse, aceitar ou rejeitar solicitações recebidas e remover conexões existentes. A funcionalidade permite que o usuário veja as atividades e eventos de seus amigos/interesses e interaja com eles de maneira mais próxima.
 Pré-Condições | 1- O usuário deve estar logado no aplicativo. 2- O usuáro deve ter um perfil configurado
 Pós-Condição de Sucesso | 1- O usuário adicionou um ou mais outros usuários à sua lista de amigos/interesses. 2- O usuário pode visualizar e interagir com as atividades e eventos dos amigos/interesses adicionados.
 Pós-Condição de Falha | 1- A solicitação de amizade/interesse não foi enviada ou aceita. 2- O usuário não consegue adicionar o outro usuário à sua lista de amigos/interesses. 3- O usuário não consegue remover um amigo/interesse existente.
 Ator Principal | Usuário
-Atores Secundários | 1- Outro Usuário (que recebe a solicitação). 2- Sistema de Notificação
-Gatilho | O usuário decide adicionar outro usuário como amigo/interesse.
-Casos Incluídos | 1- Enviar Solicitação de Amizade/Interesse. 2- Aceitar/Rejeitar Solicitação de Amizade/Interesse. 3- Remover Amigo/Interesse.
+Atores Secundários | Nenhum
+Gatilho | O usuário clica no botão "adicionar".
+Casos Incluídos | Nenhum
 
 * #### Fluxo Principal:
 Passo | Ação
 -- | --
-1 | O usuário navega pelo aplicativo e seleciona o perfil de outro usuário que deseja adicionar.
+1 | O usuário navega pelo aplicativo e seleciona o perfil de um usuário que deseja adicionar.
 2 | Na página de perfil, o usuário encontra e clica no botão "Adicionar como Amigo/Interesse".
 3 | O aplicativo envia uma notificação ao usuário que foi adicionado, informando-o da solicitação.
 4 | O usuário que recebeu a solicitação pode aceitar ou recusar a solicitação de amizade/interesse.
@@ -125,26 +124,19 @@ Passo | Ação
 * #### Fluxo Alternativo:
 Passo | Ação
 -- | --
-X.1 | O usuário que recebeu a solicitação opta por rejeitá-la.
-X.2 | O usuário que enviou a solicitação é notificado da rejeição.
-X.3 | Nenhuma conexão é estabelecida entre os usuários.
-Y.1 | A solicitação permanece pendente até que o usuário adicionado tome uma ação (aceitar ou rejeitar).
-Y.2 | O usuário que enviou a solicitação pode verificar o status da mesma (pendente, aceita ou rejeitada) em sua área de notificações.
-Z.1 | O usuário navega até sua lista de amigos/interesses.
-Z.2 | O usuário escolhe um amigo/interesse que deseja remover.
-Z.3 | O aplicativo pede uma confirmação para remover o amigo/interesse.
-Z.4 | Após confirmação, o amigo/interesse é removido da lista.
+4.1 | O usuário que recebeu a solicitação opta por rejeitá-la.
+4.2 | A solicitação desaparece e não notifica o outro usuário.
 
 ### UC05 - Enviar Mensagens
 Campo | Descrição
 -- | --
-Requisitos Relacionados | O caso de uso cumpre completamente o requisito funcional, que estabelece que o sistema permita com que usuários que se tornaram amigos/interesses possam conversar entre si atravé de um chat gerado pelo próprio sistema dentro do aplicativo.
+Requisitos Relacionados | UR-21; UR-22; UR-24
 Descrição Detalhada | Este caso de uso descreve como um usuário pode enviar e receber mensagens diretas de outros usuários no aplicativo. A funcionalidade inclui a capacidade de iniciar novas conversas, receber notificações sobre novas mensagens e visualizar o histórico de conversas.
 Pré-Condições | 1- O usuário deve estar logado no aplicativo. 2- O usuário deve ter um perfil configurado. 3- O usuário deve ter pelo menos um amigo/interesse adicionado para iniciar uma conversa.
 Pós-Condição de Sucesso | 1- A mensagem é enviada com sucesso para o destinatário. 2- O destinatário recebe uma notificação sobre a nova mensagem. 3- A conversa é registrada no histórico de mensagens de ambos os usuários.
-Pós-Condição de Falha | 1- A mensagem não é enviada devido a problemas técnicos. 2- O destinatário não recebe a notificação sobre a nova mensagem. 3- A conversa não é registrada corretamente no histórico de mensagens.
-Atores Principais | 1- Usuário (Remetente). 2- Usuário (Destinatário)
-Atores Secundários | Sistema de Notificação
+Pós-Condição de Falha | 1- O sistema informa que houve erro ao enviar a mensagem.
+Atores Principais | 1- Usuário (Remetente e Destinatário)
+Atores Secundários | Nenhum
 Gatilho | O usuário decide enviar uma mensagem direta para outro usuário.
 Casos Incluídos | 1- Enviar Notificação de Nova Mensagem. 2- Visualizar Histórico de Mensagens
 
@@ -155,22 +147,16 @@ Passo | Ação
 2 | O usuário escolhe o amigo/interesse com quem deseja iniciar uma conversa.
 3 | O usuário digita a mensagem no campo de texto.
 4 | O usuário clica no botão "Enviar" para enviar a mensagem.
-5 | O aplicativo processa a mensagem e a envia ao destinatário.
+5 | O aplicativo a envia ao destinatário.
 6 | O destinatário recebe uma notificação sobre a nova mensagem.
 7 | A conversa é registrada no histórico de mensagens de ambos os usuários.
 
 * #### Fluxo Alternativo:
 Passo | Ação
 -- | --
-X.1 | O sistema detecta um problema técnico e a mensagem não é enviada.
-X.2 | O usuário é notificado do erro e recebe a opção de tentar enviar a mensagem novamente.
-X.3 | O usuário pode tentar reenviar a mensagem, reiniciando do passo 3 do fluxo principal.
-Y.1 | A mensagem é enviada com sucesso e o destinatário é notificado.
-Y.2 | O destinatário não responde imediatamente à mensagem.
-Y.3 | A conversa é registrada no histórico, e o remetente pode visualizar a mensagem enviada e aguardar uma resposta
-Z.1 | O usuário digita a mensagem no campo de texto.
-Z.2 | O usuário opta por cancelar o envio da mensagem.
-Z.3 | A mensagem é descartada e não é registrada no histórico.
+4.1 | O sistema detecta um problema técnico e a mensagem não é enviada.
+4.2 | O usuário é notificado do erro e tem a opção de notificar erro.
+4.3 | O usuário pode tentar reenviar a mensagem, reiniciando do passo 3 do fluxo principal.
 
 ### UC06 - Nome do caso de uso
 Campo | Descrição
