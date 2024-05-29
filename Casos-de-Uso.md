@@ -1,6 +1,6 @@
 # Diagrama
 
-![image](https://github.com/Luc4s-E/Analise-de-software/assets/85532087/2021752c-0aa4-49d0-9962-77dc6ca7c350)
+![Diagrama em branco](https://github.com/Luc4s-E/Analise-de-software/assets/135077448/d77dba19-ce0f-4d7c-8c16-352002f240a8)
 
 # Descrição de Casos de Uso
 
