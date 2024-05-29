@@ -181,7 +181,7 @@ Passo | Ação
 4 | O usuário seleciona a mídia desejada e confirma o envio.
 5 | O sistema verifica a compatibilidade e tamanho da mídia.
 6 | O sistema envia a mídia ao destinatário.
-7 | O sistema notifica ambos os usuários do envio bem-sucedido.
+7 Inclui: Enviar Mensagens | O sistema notifica ambos os usuários do envio bem-sucedido.
 
 * #### Fluxo Alternativo:
 Passo | Ação
