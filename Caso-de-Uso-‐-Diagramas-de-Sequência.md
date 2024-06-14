@@ -8,6 +8,9 @@
 
 ### UC03 - Ingressar a um Evento
 
+![Diagrama de sequencia](https://github.com/Luc4s-E/Analise-de-software/assets/162510645/aeebb95c-943f-4ea8-83e9-be3356b8de11)
+
+
 ### UC04 - Adicionar e Gerenciar Amigos/Interesses
 
 ### UC05 - Enviar mensagens
