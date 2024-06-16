@@ -14,9 +14,13 @@
 
 ### UC05 - Enviar mensagens
 
+![image](https://github.com/Luc4s-E/Analise-de-software/assets/85532087/bdede646-f7ce-473e-b485-c8c9e6206d97)
+
 ### UC06 - Compartilhar Mídias
+
 ![image](https://github.com/Luc4s-E/Analise-de-software/assets/170280292/99d11ede-6832-4052-9df2-a7622e719cbb)
 
 # Diagrama de Classes
+
 ![image](https://github.com/Luc4s-E/Analise-de-software/assets/85532087/5d9e706a-5201-4d1b-b016-048991cf6d0d)
 
