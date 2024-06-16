@@ -10,11 +10,13 @@
 
 ![Diagrama de sequencia](https://github.com/Luc4s-E/Analise-de-software/assets/162510645/aeebb95c-943f-4ea8-83e9-be3356b8de11)
 
-
 ### UC04 - Adicionar e Gerenciar Amigos/Interesses
 
 ### UC05 - Enviar mensagens
 
 ### UC06 - Compartilhar Mídias
 ![image](https://github.com/Luc4s-E/Analise-de-software/assets/170280292/99d11ede-6832-4052-9df2-a7622e719cbb)
+
+# Diagrama de Classes
+![image](https://github.com/Luc4s-E/Analise-de-software/assets/85532087/5d9e706a-5201-4d1b-b016-048991cf6d0d)
 
