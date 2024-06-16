@@ -11,6 +11,8 @@
 ![Diagrama de sequencia](https://github.com/Luc4s-E/Analise-de-software/assets/162510645/aeebb95c-943f-4ea8-83e9-be3356b8de11)
 
 ### UC04 - Adicionar e Gerenciar Amigos/Interesses
+![image](https://github.com/Luc4s-E/Analise-de-software/assets/162527561/20d364ef-5d7d-459a-b5d1-7157474c586b)
+
 
 ### UC05 - Enviar mensagens
 
